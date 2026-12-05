@@ -1,5 +1,4 @@
 @def title = "Homepage Isaia Nisoli"
-@def tags = ["syntax", "code"]
 
 # A small introduction
 
