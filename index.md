@@ -19,3 +19,5 @@ Instituto de Matemática, UFRJ\\
 Av. Athos da Silveira Ramos 149\\
 Centro de Tecnologia, Bloco C\\
 Cidade Universitária, Rio de Janeiro, RJ, Brazil
+
+Email: [nisoli@im.ufrj.br](mailto:nisoli@im.ufrj.br)
