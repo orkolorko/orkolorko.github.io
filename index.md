@@ -2,15 +2,16 @@
 
 # Isaia Nisoli
 
-I'm a professor at the Instituto de Matemática of UFRJ, Universidade Federal do Rio de Janeiro, where I have worked since November 2013.
+I'm an Associate Professor at the Instituto de Matemática of UFRJ, Universidade Federal do Rio de Janeiro, where I have worked since November 2013. Until January 2027 I am also a Specially Appointed Associate Professor at the Research Institute for Electronic Science of Hokkaido University.
 
-My research is on rigorous computational methods in ergodic theory: computer-assisted proofs of the statistical properties of dynamical systems and stochastic processes, such as invariant measures, Lyapunov exponents, linear response and the spectra of transfer operators.
+My research is on computer-assisted proofs in ergodic theory: rigorous computational methods that prove statements about the statistical properties of dynamical systems and stochastic processes, such as invariant measures, Lyapunov exponents, linear response and the spectra of transfer operators. Much of it follows one phenomenon, [noise-induced order](/research/noise-induced-order/).
 
-- [Research](/research/): preprints and published papers
+- [Research](/research/): research interests, preprints and published papers
+- [Software](/software/): Julia packages for rigorous computation
 - [Talks](/talks/)
 - [Teaching](/teaching/)
-- [Code on GitHub](https://github.com/orkolorko)
 - [About me](/about/)
+- [GitHub](https://github.com/orkolorko) · [ORCID](https://orcid.org/0000-0003-2474-594X)
 
 ## Contact
 
