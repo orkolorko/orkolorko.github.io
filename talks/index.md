@@ -4,8 +4,13 @@
 
 ## Recordings
 
-- *Noise-induced order, Ruelle-Pollicott resonances and statistical periodicity*, Isaac Newton Institute, Cambridge, 2026 ([video](https://www.youtube.com/watch?v=FgKIgXuxQEo))
-- *A simple system presenting Noise Induced Order*, Dinamici seminar ([video](https://www.youtube.com/watch?v=2h8BPdOMaNQ))
+- *Noise-induced order, Ruelle-Pollicott resonances and statistical periodicity*, Isaac Newton Institute, Cambridge, 19 August 2026 ([video](https://www.youtube.com/watch?v=FgKIgXuxQEo))
+- *Rigorous enclosure of the discrete spectrum for transfer operators*, DinAmicI in Rio, IMPA, September 2024 ([video](https://www.youtube.com/watch?v=_iVRw-4gXEU))
+- *Rigorous enclosure of the discrete spectrum for transfer operators*, *Computer-assisted proofs, proof assistants and visualization in dynamical systems*, CRM, Pisa, 18 June 2024 ([video](https://www.youtube.com/watch?v=f0qo6wJO9U4), from the start of the recording)
+- *A simple system presenting Noise Induced Order*, DinAmicI: Another Internet Seminar, 16 November 2020 ([video](https://www.youtube.com/watch?v=2h8BPdOMaNQ))
+- *Como o ruído gera ordem?*, colloquium, Instituto de Física, UFF, 10 November 2020, in Portuguese ([video](https://www.youtube.com/watch?v=vMS7ln0UdyM))
+- *A proof of Noise Induced Order in the BZ map, and some remarks on the phenomenon*, CRM CAMP Nonlinear Analysis Seminar, 8 September 2020 ([video](https://www.youtube.com/watch?v=oAiE0drVQkA))
+- *Noise-induced order in the Belousov-Zhabotinsky reaction*, Seminário de Sistemas Dinâmicos, IMPA, 2018 ([video](https://www.youtube.com/watch?v=QGGtivx5Kag))
 
 ## Invited talks
 
@@ -13,7 +18,7 @@
 
 - *Transfer operators and Ruelle-Pollicott resonances in noise-induced order*, workshop *Progress in random and non-autonomous dynamical systems: dynamics across scales*, RIMS, Kyoto University, 28 September 2026.
 - *Rigorous computation for nonlinear transfer operators of coupled maps*, same workshop, 30 September 2026.
-- *Noise-induced order, Ruelle-Pollicott resonances and statistical periodicity*, workshop *Operator approaches to dynamics: new connections*, Isaac Newton Institute, Cambridge, 19 August 2026.
+- *Noise-induced order, Ruelle-Pollicott resonances and statistical periodicity*, workshop *Operator approaches to dynamics: new connections*, Isaac Newton Institute, Cambridge, 19 August 2026 ([video](https://www.youtube.com/watch?v=FgKIgXuxQEo)).
 
 ### 2025
 
@@ -23,10 +28,10 @@
 
 ### 2024
 
-- *Rigorous enclosure of the discrete spectrum for transfer operators*, DinAmicI in Rio, IMPA.
+- *Rigorous enclosure of the discrete spectrum for transfer operators*, DinAmicI in Rio, IMPA ([video](https://www.youtube.com/watch?v=_iVRw-4gXEU)).
 - *Rigorous enclosure of the discrete spectrum for transfer operators*, *Research on Random, Non-autonomous and Multi-valued Dynamical Systems*, RIMS, Kyoto.
 - *Rigorous enclosure of the discrete spectrum for transfer operators*, EDAI, 104th edition, UFF, 5 July 2024.
-- *Rigorous enclosure of the discrete spectrum for transfer operators*, *Computer-assisted proofs, proof assistants and visualization in dynamical systems*, CRM, Pisa.
+- *Rigorous enclosure of the discrete spectrum for transfer operators*, *Computer-assisted proofs, proof assistants and visualization in dynamical systems*, CRM, Pisa ([video](https://www.youtube.com/watch?v=f0qo6wJO9U4)).
 - *Rigorous enclosure of the discrete spectrum for transfer operators*, EquaDiff, Karlstad.
 
 ### 2023
@@ -48,6 +53,9 @@
 
 ### 2020
 
+- *A simple system presenting Noise Induced Order*, DinAmicI: Another Internet Seminar, 16 November 2020 ([video](https://www.youtube.com/watch?v=2h8BPdOMaNQ)).
+- *Como o ruído gera ordem?*, colloquium, Instituto de Física, UFF, 10 November 2020 ([video](https://www.youtube.com/watch?v=vMS7ln0UdyM)).
+- *A proof of Noise Induced Order in the BZ map, and some remarks on the phenomenon*, CRM CAMP Nonlinear Analysis Seminar, 8 September 2020 ([video](https://www.youtube.com/watch?v=oAiE0drVQkA)).
 - *Sufficient conditions for noise induced order*, UFV.
 
 ### 2019
@@ -59,7 +67,7 @@
 ### 2018
 
 - *Algumas aplicações da aproximação rigorosa de medidas invariantes*, UFF.
-- *Noise-induced order in the Belousov-Zhabotinsky reaction*, IMPA.
+- *Noise-induced order in the Belousov-Zhabotinsky reaction*, IMPA ([video](https://www.youtube.com/watch?v=QGGtivx5Kag)).
 - *Noise-induced order in the Belousov-Zhabotinsky reaction*, UFRJ.
 
 ### 2017
