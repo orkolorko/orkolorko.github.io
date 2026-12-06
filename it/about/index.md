@@ -10,7 +10,7 @@ Caravaggio, *Medusa*. Fonte: FAFPqU12CekL8Q su Google Cultural Institute (pubbli
 
 # Percorso accademico
 
-Ho fatto la laurea triennale all'Università di Milano-Bicocca sotto la direzione di Leonardo Colzani, con una tesi su "La misura di Hausdorff e l'approssimazione diofantina".
+Ho fatto la laurea triennale all'Università di Milano-Bicocca sotto la direzione di Leonardo Colzani, con una tesi su "La misura di Hausdorff e l'approssimazione diofantea".
 
 Anche la laurea specialistica è stata all'Università di Milano-Bicocca, sotto la direzione di [Alessandro Ghigi](http://www-dimat.unipv.it/ghigi/): [Il gruppo fondamentale delle varietà di Fano](/assets/tesifinale.pdf).
 

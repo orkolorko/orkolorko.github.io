@@ -10,7 +10,7 @@ Caravaggio, *Medusa*. Source: FAFPqU12CekL8Q at Google Cultural Institute (publi
 
 # Academic history
 
-I did my Bachelor at Università di Milano-Bicocca under the direction of Leonardo Colzani, with a dissertation on "La misura di Hausdorff e l'approssimazione diofantina".
+I did my Bachelor at Università di Milano-Bicocca under the direction of Leonardo Colzani, with a dissertation on "La misura di Hausdorff e l'approssimazione diofantea".
 
 My Master was also at Università di Milano-Bicocca, under the direction of [Alessandro Ghigi](http://www-dimat.unipv.it/ghigi/): [Il gruppo fondamentale delle varietà di Fano](/assets/tesifinale.pdf) (in Italian).
 

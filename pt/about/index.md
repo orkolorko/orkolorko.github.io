@@ -10,7 +10,7 @@ Caravaggio, *Medusa*. Fonte: FAFPqU12CekL8Q no Google Cultural Institute (domín
 
 # Formação acadêmica
 
-Fiz a graduação na Università di Milano-Bicocca sob a orientação de Leonardo Colzani, com uma monografia sobre "La misura di Hausdorff e l'approssimazione diofantina".
+Fiz a graduação na Università di Milano-Bicocca sob a orientação de Leonardo Colzani, com uma monografia sobre "La misura di Hausdorff e l'approssimazione diofantea".
 
 O mestrado também foi na Università di Milano-Bicocca, sob a orientação de [Alessandro Ghigi](http://www-dimat.unipv.it/ghigi/): [Il gruppo fondamentale delle varietà di Fano](/assets/tesifinale.pdf) (em italiano).
 

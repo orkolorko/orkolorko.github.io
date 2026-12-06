@@ -10,7 +10,7 @@
 
 # 学歴
 
-学部はミラノ・ビコッカ大学で、Leonardo Colzani の指導のもと、卒業論文 "La misura di Hausdorff e l'approssimazione diofantina"（ハウスドルフ測度とディオファントス近似）を書きました。
+学部はミラノ・ビコッカ大学で、Leonardo Colzani の指導のもと、卒業論文 "La misura di Hausdorff e l'approssimazione diofantea"（ハウスドルフ測度とディオファントス近似）を書きました。
 
 修士課程も同じくミラノ・ビコッカ大学で、[Alessandro Ghigi](http://www-dimat.unipv.it/ghigi/) の指導のもと、[Il gruppo fondamentale delle varietà di Fano](/assets/tesifinale.pdf)（ファノ多様体の基本群、イタリア語）を書きました。
 

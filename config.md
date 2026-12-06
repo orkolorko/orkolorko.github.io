@@ -16,7 +16,7 @@ Add here files or directories that should be ignored by Franklin, otherwise
 these files might be copied and, if markdown, processed by Franklin which
 you might not want. Indicate directories by ending the name with a `/`.
 -->
-@def ignore = ["node_modules/", "franklin", "franklin.pub", "CLAUDE.md", "Project.toml", "Manifest.toml", ".gitlab-ci.yml", "package.json", "package-lock.json"]
+@def ignore = ["node_modules/", "franklin", "franklin.pub", "CLAUDE.md", "Project.toml", "Manifest.toml", "package.json", "package-lock.json"]
 
 <!--
 Add here global latex commands to use throughout your
