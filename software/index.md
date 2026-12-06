@@ -27,6 +27,8 @@ The computations in my papers are done in [Julia](https://julialang.org), mostly
 ## Code of the papers
 
 - [GKWExperiments.jl](https://github.com/orkolorko/GKWExperiments.jl): *Certified spectral approximation of transfer operators and the Gauss map*; data on Harvard Dataverse, [doi:10.7910/DVN/HKM3Y2](https://doi.org/10.7910/DVN/HKM3Y2).
+- [RigorousUlam2D.jl](https://github.com/orkolorko/RigorousUlam2D.jl) ([documentation](https://orkolorko.github.io/RigorousUlam2D.jl/dev/), [Zenodo](https://doi.org/10.5281/zenodo.24709291)): certified Ulam approximation of the stationary density of a map of the two-torus with additive uniform noise, the computations of a paper with M. J. Pacífico and R. Bioni Liberalquino, *Stationary densities of random maps with additive BV noise: existence, regularity and certified Ulam approximation*.
+- [PlateauExperiment.jl](https://github.com/orkolorko/PlateauExperiment.jl): an experiment on the Plateau map, for C. Lopez Vereau's thesis.
 - [UnimodalNIO](https://github.com/orkolorko/UnimodalNIO): the numerical experiments of *How does noise induce order?*
 - [LinearResponseNonlinearity](https://github.com/orkolorko/LinearResponseNonlinearity): Sage code for *A rigorous computational approach to linear response*.
 - [compinvmeas-python-release-noise](https://github.com/orkolorko/compinvmeas-python-release-noise): computation of stationary measures of random dynamical systems, the release files from Maurizio Monge's homepage.
@@ -37,4 +39,19 @@ The computations in my papers are done in [Julia](https://julialang.org), mostly
 
 - [HSI](https://github.com/orkolorko/HSI): lecture notes and notebooks for the Hokkaido Summer Institute school on dynamics and computation; earlier years in [HSI2025](https://github.com/orkolorko/HSI2025), [HSI2024](https://github.com/orkolorko/HSI2024), [HSI2023](https://github.com/orkolorko/HSI2023) and [HokkaidoSchool](https://github.com/orkolorko/HokkaidoSchool).
 
-Everything else is on [GitHub](https://github.com/orkolorko).
+## Other repositories
+
+Earlier experiments and tools, as they were left:
+
+- [PseudoSpectra](https://github.com/orkolorko/PseudoSpectra): early work on the computation of pseudospectra; [ExperimentsPseudospectra.jl](https://github.com/orkolorko/ExperimentsPseudospectra.jl), [ResolventFormalism](https://github.com/orkolorko/ResolventFormalism).
+- [Fourier2D](https://github.com/orkolorko/Fourier2D): discretisation of stationary measures by two-dimensional Fourier series.
+- [ResponseManneville](https://github.com/orkolorko/ResponseManneville), [ThermodynamicalRigorous.jl](https://github.com/orkolorko/ThermodynamicalRigorous.jl), [KanekoExperimentsCesar.jl](https://github.com/orkolorko/KanekoExperimentsCesar.jl), [ODEBZ](https://github.com/orkolorko/ODEBZ) (ODE experiments on the Belousov-Zhabotinsky reaction), [NewtonExperiments](https://github.com/orkolorko/NewtonExperiments) (experiments on Newton's method).
+- [DiffCheckNumbers.jl](https://github.com/orkolorko/DiffCheckNumbers.jl): sparse differentiation arithmetic for Julia.
+- [MatrixChainMultiplication.jl](https://github.com/orkolorko/MatrixChainMultiplication.jl): algorithms for the matrix chain multiplication problem.
+- [taylor](https://github.com/orkolorko/taylor): Taylor arithmetic for Sage.
+- [JuliaPisa2024](https://github.com/orkolorko/JuliaPisa2024), [NuovoPacchettoPisa.jl](https://github.com/orkolorko/NuovoPacchettoPisa.jl), [ExperimentsMultithreading.jl](https://github.com/orkolorko/ExperimentsMultithreading.jl).
+- [NotesRealAnalysis](https://github.com/orkolorko/NotesRealAnalysis): real analysis notes (LaTeX source).
+- [Historical](https://github.com/orkolorko/Historical): older C++ code from my research, collected in one place, untidy and probably not working.
+- [latex-article-template](https://github.com/orkolorko/latex-article-template), [julia-pkgtemplate](https://github.com/orkolorko/julia-pkgtemplate), [calculo_template_administra](https://github.com/orkolorko/calculo_template_administra): templates.
+
+All of it is on [GitHub](https://github.com/orkolorko).

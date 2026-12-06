@@ -18,32 +18,6 @@ My Ph.D. thesis was done under the direction of [Marco Abate](https://pagine.dm.
 
 During my Ph.D. I started a parallel work in ergodic theory, collaborating with [Stefano Galatolo](http://users.dma.unipi.it/galatolo/), from which my current main research interest was born: **rigorous computational methods for ergodic theory**.
 
-# Curriculum
-
-## Positions
-
-- Professor Associado (Associate Professor), Instituto de Matemática, UFRJ, since 2025; at UFRJ since November 2013, as Professor Adjunto until 2025.
-- Specially Appointed Associate Professor, Research Institute for Electronic Science, Hokkaido University: April 2022 to March 2023, and August 2026 to January 2027 (Foreign Invited Faculty Program).
-- Head of the Department of Mathematics, Instituto de Matemática, UFRJ, April 2023 to April 2025.
-- Postdoctoral researcher, Uppsala University, with Warwick Tucker, December 2016 to June 2017.
-- Postdoctoral researcher, UFRJ and IMPA, with Maria José Pacífico, 2011–2013.
-
-## Education
-
-- Ph.D. in Mathematics, Università di Pisa, 2011.
-- M.Sc. in Mathematics, Università di Milano-Bicocca, 2006.
-- B.Sc. in Mathematics, Università di Milano-Bicocca, 2004.
-
-## Organisation
-
-- International Conference on Random Dynamical Systems and Related Fields, UFRJ, March 2026, with Pablo G. Barrientos.
-- Hokkaido Summer Institute, every year since 2021, with Stefano Galatolo and Yuzuru Sato.
-- VN-RIO: Validated Numerics for Dynamical Systems and Related Topics, UFRJ, 2019.
-- EDAI (Encontros Dinâmicos Além das Instituições), the joint dynamics seminar of UFF, PUC-Rio and UFRJ, 2016 to 2017.
-
-## Service
-
-- Referee for *Nonlinearity*, *Chaos*, *Chaos, Solitons & Fractals*, *Physica D* and *Journal of Nonlinear Science*.
-- Project reviewer for CNPq, since 2015.
+Since November 2013 I have been at the Instituto de Matemática of UFRJ; the full record is in my [curriculum vitae](/cv/).
 
 ORCID: [0000-0003-2474-594X](https://orcid.org/0000-0003-2474-594X)

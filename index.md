@@ -10,7 +10,7 @@ My research is on computer-assisted proofs in ergodic theory: rigorous computati
 - [Software](/software/): Julia packages for rigorous computation
 - [Talks](/talks/)
 - [Teaching](/teaching/)
-- [About me](/about/)
+- [Curriculum vitae](/cv/) · [About me](/about/)
 - [GitHub](https://github.com/orkolorko) · [ORCID](https://orcid.org/0000-0003-2474-594X)
 
 ## Contact
