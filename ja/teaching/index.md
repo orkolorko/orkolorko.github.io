@@ -1,6 +1,4 @@
 @def title = "教育"
-@def review = "pending"
-<!-- REVIEW: Japanese translation drafted by Claude on 2026-12-06, not yet reviewed by Isaia. Remove this comment and the review variable once checked. -->
 
 # 教育
 

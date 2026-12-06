@@ -1,10 +1,8 @@
 @def title = "自己紹介"
-@def review = "pending"
-<!-- REVIEW: Japanese translation drafted by Claude on 2026-12-06, not yet reviewed by Isaia. Remove this comment and the review variable once checked. -->
 
 # 生い立ち
 
-イタリアの、画家カラヴァッジョの出身地として知られるカラヴァッジョの町の近くで生まれました。
+イタリアの、画家カラヴァッジョの出身地として知られるカラヴァッジョの近郊で生まれました。
 
 ![Medusa](/assets/800px-Caravaggio_-_Medusa_-_Google_Art_Project.jpg)
 

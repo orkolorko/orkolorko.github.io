@@ -6,7 +6,7 @@ Mi occupo di dimostrazioni assistite dal calcolatore in teoria ergodica: metodi 
 
 ## Temi di ricerca
 
-- [Ordine indotto dal rumore](/it/research/noise-induced-order/): come l'aggiunta di rumore a un sistema caotico possa renderlo più regolare, dalle dimostrazioni di esistenza assistite dal calcolatore alle dimostrazioni a mano e alle risonanze che stanno dietro alla sua periodicità statistica.
+- [Ordine indotto dal rumore](/it/research/noise-induced-order/): come l'aggiunta di rumore a un sistema caotico possa renderlo più regolare, dalle dimostrazioni di esistenza assistite dal calcolatore alle dimostrazioni analitiche e alle risonanze che stanno dietro alla sua periodicità statistica.
 - [Approssimazione rigorosa di misure invarianti](/it/research/invariant-measures/): discretizzazioni di tipo Ulam degli operatori di trasferimento con stime d'errore certificate, risposta lineare, coefficienti di diffusione e convergenza all'equilibrio.
 - [Spettri di operatori di trasferimento](/it/research/transfer-operator-spectra/): inclusioni certificate di autovalori, risonanze e pseudospettri, con l'operatore di Gauss-Kuzmin-Wirsing come caso di prova.
 - [Sistemi dinamici aleatori ed esponenti di Lyapunov](/it/research/random-dynamics/): misure stazionarie ed esponenti di Lyapunov di mappe aleatorie, e la struttura di mappe aleatorie guidate da rumore markoviano.

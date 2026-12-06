@@ -59,4 +59,4 @@ To add a new top-level section, create a directory with an `index.md` and add a 
 
 ## Languages
 
-English pages live at the root; Portuguese, Italian and Japanese translations live under `pt/`, `it/` and `ja/` with the same relative paths (`pt/research/` translates `research/`). The translations carry the prose only and link to the English page for long lists (publications, talks, packages, CV, course boards). `utils.jl` builds the sidebar navigation, the language switcher and the `hreflang` links from the page path: a page with no translation switches to its nearest translated ancestor. The Japanese pages carry `@def review = "pending"` until Isaia has checked them.
+English pages live at the root; Portuguese, Italian and Japanese translations live under `pt/`, `it/` and `ja/` with the same relative paths (`pt/research/` translates `research/`). The translations carry the prose only and link to the English page for long lists (publications, talks, packages, CV, course boards). `utils.jl` builds the sidebar navigation, the language switcher and the `hreflang` links from the page path: a page with no translation switches to its nearest translated ancestor.
