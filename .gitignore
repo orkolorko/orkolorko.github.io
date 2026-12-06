@@ -3,3 +3,7 @@ __site/
 franklin
 franklin.pub
 node_modules/
+Manifest.toml
+package.json
+package-lock.json
+_rss/
