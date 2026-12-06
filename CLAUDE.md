@@ -56,3 +56,7 @@ Global variables are defined in `config.md` and filled in templates with `{{fill
 LaTeX commands defined in `config.md` (e.g., `\newcommand{\R}{\mathbb R}`) are available on all pages.
 
 To add a new top-level section, create a directory with an `index.md` and add a link in `_layout/sidebar.html`.
+
+## Languages
+
+English pages live at the root; Portuguese, Italian and Japanese translations live under `pt/`, `it/` and `ja/` with the same relative paths (`pt/research/` translates `research/`). The translations carry the prose only and link to the English page for long lists (publications, talks, packages, CV, course boards). `utils.jl` builds the sidebar navigation, the language switcher and the `hreflang` links from the page path: a page with no translation switches to its nearest translated ancestor. The Japanese pages carry `@def review = "pending"` until Isaia has checked them.
