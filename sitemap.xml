@@ -2,62 +2,80 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 
 <url>
-    <loc>https://orkolorko.github.io/menu3/index.html</loc>
-    <lastmod>2026-08-03</lastmod>
+    <loc>https://orkolorko.github.io/research/other/index.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+</url>
+<url>
+    <loc>https://orkolorko.github.io/software/index.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+</url>
+<url>
+    <loc>https://orkolorko.github.io/talks/index.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+</url>
+<url>
+    <loc>https://orkolorko.github.io/research/noise-induced-order/index.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+</url>
+<url>
+    <loc>https://orkolorko.github.io/research/random-dynamics/index.html</loc>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
 </url>
 <url>
     <loc>https://orkolorko.github.io/research/index.html</loc>
-    <lastmod>2026-08-03</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
 </url>
 <url>
-    <loc>https://orkolorko.github.io/menu2/index.html</loc>
-    <lastmod>2026-08-03</lastmod>
+    <loc>https://orkolorko.github.io/cv/index.html</loc>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
 </url>
 <url>
     <loc>https://orkolorko.github.io/teaching/analise-real-2-2026-1/index.html</loc>
-    <lastmod>2026-08-03</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
 </url>
 <url>
-    <loc>https://orkolorko.github.io/CLAUDE/index.html</loc>
-    <lastmod>2026-08-03</lastmod>
+    <loc>https://orkolorko.github.io/research/invariant-measures/index.html</loc>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
 </url>
 <url>
-    <loc>https://orkolorko.github.io/old_index/index.html</loc>
-    <lastmod>2026-08-03</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
-</url>
-<url>
-    <loc>https://orkolorko.github.io/menu1/index.html</loc>
-    <lastmod>2026-08-03</lastmod>
+    <loc>https://orkolorko.github.io/research/transfer-operator-spectra/index.html</loc>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
 </url>
 <url>
     <loc>https://orkolorko.github.io/index.html</loc>
-    <lastmod>2026-08-03</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
 </url>
 <url>
     <loc>https://orkolorko.github.io/about/index.html</loc>
-    <lastmod>2026-08-03</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
 </url>
 <url>
     <loc>https://orkolorko.github.io/teaching/index.html</loc>
-    <lastmod>2026-08-03</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
 </url>
