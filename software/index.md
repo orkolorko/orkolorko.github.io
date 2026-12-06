@@ -50,7 +50,6 @@ Earlier experiments and tools, as they were left:
 - [MatrixChainMultiplication.jl](https://github.com/orkolorko/MatrixChainMultiplication.jl): algorithms for the matrix chain multiplication problem.
 - [taylor](https://github.com/orkolorko/taylor): Taylor arithmetic for Sage.
 - [JuliaPisa2024](https://github.com/orkolorko/JuliaPisa2024), [NuovoPacchettoPisa.jl](https://github.com/orkolorko/NuovoPacchettoPisa.jl), [ExperimentsMultithreading.jl](https://github.com/orkolorko/ExperimentsMultithreading.jl).
-- [NotesRealAnalysis](https://github.com/orkolorko/NotesRealAnalysis): real analysis notes (LaTeX source).
 - [Historical](https://github.com/orkolorko/Historical): older C++ code from my research, collected in one place, untidy and probably not working.
 - [latex-article-template](https://github.com/orkolorko/latex-article-template), [julia-pkgtemplate](https://github.com/orkolorko/julia-pkgtemplate), [calculo_template_administra](https://github.com/orkolorko/calculo_template_administra): templates.
 

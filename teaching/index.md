@@ -2,6 +2,8 @@
 
 # Teaching
 
+Recorded courses and summer-school material are on the [online courses](/courses/) page.
+
 ## Course pages
 
 ### 2026
