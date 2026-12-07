@@ -9,6 +9,8 @@ The computations in my papers are done in [Julia](https://julialang.org), mostly
 - **[RigorousInvariantMeasures.jl](https://github.com/JuliaDynamics/RigorousInvariantMeasures.jl)**, in the JuliaDynamics organisation ([documentation](https://juliadynamics.github.io/RigorousInvariantMeasures.jl/stable/), [Zenodo](https://doi.org/10.5281/zenodo.24764929)).
   Rigorous approximation of the absolutely continuous invariant measures of one-dimensional maps, by the coarse-fine scheme with a posteriori estimates on the mixing time, as in the *Chaos, Solitons & Fractals* 2023 paper; also the Ulam scheme for systems with additive uniform noise.
 
+{{figures rim-w-map rim-induced-lsv rim-lorenz}}
+
 - **[BallArithmetic.jl](https://github.com/JuliaBallArithmetic/BallArithmetic.jl)**, with Luca Ferranti, in the JuliaBallArithmetic organisation ([documentation](https://juliaballarithmetic.github.io/BallArithmetic.jl/stable/)).
   Rigorous numerical linear algebra in midpoint-radius arithmetic: ball scalars, vectors and matrices stored as separate centre and radius arrays, so that BLAS can be used; verified matrix products, eigenvalue enclosures and singular value bounds following Rump, Miyajima, Ogita and Oishi; a rigorous FFT with a priori error bounds.
 

@@ -7,6 +7,8 @@ A map perturbed by noise at each step is a random dynamical system, whose statis
 - **The Lyapunov landscape.** With Galatolo, Lopez Vereau and Marangio we gave efficient methods to compute stationary measures and Lyapunov exponents for families of random dynamical systems with smooth additive noise.
 - **Markov-driven noise.** With Barrientos, and with Barrientos and Malicet, we study random maps driven by Markov noise rather than by a fixed kernel, an integral representation of Lyapunov exponents, and the continuity of the top Lyapunov exponent.
 
+{{figures lyapunov-sign mixing}}
+
 ## Papers
 
 - P. G. Barrientos, I. Nisoli, D. Malicet, *(co)Quasi-irreducible and (co)expanding random maps*, [arXiv:2608.18372](https://arxiv.org/abs/2608.18372) (2026).

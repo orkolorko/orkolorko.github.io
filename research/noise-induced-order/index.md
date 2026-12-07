@@ -10,6 +10,8 @@ Adding noise to a chaotic system can make it more regular: the Lyapunov exponent
 - **Statistical periodicity.** With Sato we relate the pseudoperiodic behaviour observed in noise-induced order to the Ruelle-Pollicott resonances of the annealed transfer operator, independently of dynamical stability; making that rigorous is what the work on [spectra of transfer operators](/research/transfer-operator-spectra/) is for.
 - **More general noise.** With Barrientos and Malicet we study random maps driven by Markov noise rather than by a fixed kernel, and the continuity of the top Lyapunov exponent: see [random dynamical systems](/research/random-dynamics/).
 
+{{figures bz-lyapunov nio-phase-diagram nio-lyapunov-resonances lasota-mackey}}
+
 ## Papers
 
 - Y. Sato, I. Nisoli, *Statistical periodicity in noise-induced order from Ruelle-Pollicott resonances*, [arXiv:2607.18771](https://arxiv.org/abs/2607.18771) (2026).

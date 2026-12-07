@@ -10,4 +10,6 @@
 - **統計的周期性。** 佐藤との共同研究で、ノイズ誘起秩序に見られる擬周期的な振る舞いを、力学的安定性とは独立に、アニールド転送作用素（annealed transfer operator）のルエル・ポリコット共鳴と結びつけています。これを厳密にすることが、[転送作用素のスペクトル](/ja/research/transfer-operator-spectra/)の研究の目的です。
 - **より一般のノイズ。** Barrientos、Malicet との共同研究で、固定された核ではなくマルコフ型ノイズで駆動されるランダム写像と、最大リアプノフ指数の連続性を研究しています。[ランダム力学系](/ja/research/random-dynamics/)を参照してください。
 
+{{figures bz-lyapunov nio-phase-diagram nio-lyapunov-resonances lasota-mackey}}
+
 論文とコードは[このページの英語版](/research/noise-induced-order/)にあります。

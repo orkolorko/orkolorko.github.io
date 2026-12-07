@@ -7,4 +7,6 @@ Uma aplicação perturbada por ruído a cada passo é um sistema dinâmico aleat
 - **A paisagem de Lyapunov.** Com Galatolo, Lopez Vereau e Marangio demos métodos eficientes para calcular medidas estacionárias e expoentes de Lyapunov para famílias de sistemas dinâmicos aleatórios com ruído aditivo suave.
 - **Ruído dirigido por cadeias de Markov.** Com Barrientos, e com Barrientos e Malicet, estudamos aplicações aleatórias dirigidas por ruído markoviano em vez de um núcleo fixo, uma representação integral dos expoentes de Lyapunov e a continuidade do maior expoente de Lyapunov.
 
+{{figures lyapunov-sign mixing}}
+
 Os artigos e o código estão na [versão em inglês desta página](/research/random-dynamics/).

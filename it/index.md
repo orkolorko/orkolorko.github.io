@@ -6,6 +6,8 @@ Sono Professore Associato all'Instituto de Matemática della UFRJ, Universidade 
 
 La mia ricerca riguarda le dimostrazioni assistite dal calcolatore in teoria ergodica: metodi computazionali rigorosi che dimostrano enunciati sulle proprietà statistiche di sistemi dinamici e processi stocastici, come misure invarianti, esponenti di Lyapunov, risposta lineare e spettri di operatori di trasferimento. Buona parte di essa segue un unico fenomeno, l'[ordine indotto dal rumore](/it/research/noise-induced-order/).
 
+{{figures bz-lyapunov}}
+
 - [Ricerca](/it/research/): temi di ricerca, preprint e articoli pubblicati
 - [Software](/it/software/): pacchetti Julia per il calcolo rigoroso
 - [Seminari](/it/talks/)

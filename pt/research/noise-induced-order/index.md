@@ -10,4 +10,6 @@ Adicionar ruído a um sistema caótico pode torná-lo mais regular: o expoente d
 - **Periodicidade estatística.** Com Sato relacionamos o comportamento pseudoperiódico observado na ordem induzida por ruído às ressonâncias de Ruelle-Pollicott do operador de transferência annealed, independentemente da estabilidade dinâmica; tornar isso rigoroso é o objetivo do trabalho sobre [espectros de operadores de transferência](/pt/research/transfer-operator-spectra/).
 - **Ruído mais geral.** Com Barrientos e Malicet estudamos aplicações aleatórias dirigidas por ruído markoviano em vez de um núcleo fixo, e a continuidade do maior expoente de Lyapunov: ver [sistemas dinâmicos aleatórios](/pt/research/random-dynamics/).
 
+{{figures bz-lyapunov nio-phase-diagram nio-lyapunov-resonances lasota-mackey}}
+
 Os artigos e o código estão na [versão em inglês desta página](/research/noise-induced-order/).
