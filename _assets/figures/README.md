@@ -24,3 +24,7 @@ RigorousInvariantMeasures.jl documentation; captions and links are in `utils.jl`
 | rim-contracting-lorenz.svg | same, `docs/src/examples/2DContractingLorenz-4.svg` | copied |
 | lorenz-flow-cusp.png | arXiv:1701.08743, `L3Dcusp-eps-converted-to.pdf` (xfig, drawn by M. J. Pacifico) | pdftoppm, 1000 px, pngquant |
 | contracting-lorenz-map.png | arXiv:1701.08743, `Rovella-uni.pdf` (xfig, drawn by M. J. Pacifico) | pdftoppm, mirrored as `\reflectbox` prints it in the paper, 600 px, pngquant |
+| u2d-henon.png | arXiv:2612.06793, `dynamics.henon_attractor.d0b864a.ibis.pdf` and `figures.density_henon_a77-256_d12.fb62b20.ibis.pdf` | pdftoppm (700 and 800 px), set side by side, 1400 px, pngquant |
+| u2d-lorenzlike.png | arXiv:2612.06793, `figures.density_lorenz_a51-512_d12.fb62b20.ibis.pdf` (ξ = 51/256) | pdftoppm, 1000 px, pngquant |
+| u2d-contracting-lorenz.png | arXiv:2612.06793, `figures.density_mlorenz_rho18-5_a51-256_d12.fb62b20.ibis.pdf` (ξ = 51/128) | pdftoppm, 1000 px, pngquant |
+| u2d-lorenzlike-large-noise.png | arXiv:2612.06793, `figures.density_lorenz_a77-256_d12.fb62b20.ibis.pdf` (ξ = 77/128) | pdftoppm, 1000 px, pngquant |
