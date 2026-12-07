@@ -282,6 +282,36 @@ const FIGURES = Dict(
      "Gráfico de uma aplicação com um ponto crítico plano ao lado da densidade calculada.",
      "Grafico di una mappa con un punto critico piatto accanto alla densità calcolata.",
      "平らな臨界点をもつ写像のグラフと、計算された密度。")),
+"lorenz-cusp" => ("lorenz-flow-cusp.png", 1000, 670,
+    "Galatolo, Nisoli, Pacifico, J. Stat. Phys. 170 (2018)", "https://doi.org/10.1007/s10955-018-1972-6",
+    ("The flow near the singularity p in the geometric model of a contracting Lorenz attractor, and its passage from the cross-sections Σ± to Σ̃±. Drawing by M. J. Pacifico.",
+     "O fluxo perto da singularidade p no modelo geométrico de um atrator de Lorenz contrativo, e a sua passagem das seções Σ± às seções Σ̃±. Desenho de M. J. Pacifico.",
+     "Il flusso vicino alla singolarità p nel modello geometrico di un attrattore di Lorenz contrattivo, e il suo passaggio dalle sezioni Σ± alle sezioni Σ̃±. Disegno di M. J. Pacifico.",
+     "収縮型ローレンツ・アトラクタの幾何モデルにおける特異点 p の近くの流れと、断面 Σ± から Σ̃± への移行。M. J. Pacifico による図。"),
+    ("Line drawing of a cube around a saddle point, with cross-sections on top and on the sides and flow lines between them.",
+     "Desenho de um cubo em torno de um ponto de sela, com seções no topo e nos lados e linhas de fluxo entre elas.",
+     "Disegno di un cubo attorno a un punto di sella, con sezioni sopra e ai lati e linee di flusso tra di esse.",
+     "鞍点のまわりの立方体の線画。上面と側面に断面があり、その間を流線が結ぶ。")),
+"contracting-lorenz-map" => ("contracting-lorenz-map.png", 600, 602,
+    "Galatolo, Nisoli, Pacifico, J. Stat. Phys. 170 (2018)", "https://doi.org/10.1007/s10955-018-1972-6",
+    ("A one-dimensional contracting Lorenz map, with two branches on either side of the discontinuity. Drawing by M. J. Pacifico.",
+     "Uma aplicação de Lorenz contrativa unidimensional, com dois ramos dos dois lados da descontinuidade. Desenho de M. J. Pacifico.",
+     "Una mappa di Lorenz contrattiva unidimensionale, con due rami ai due lati della discontinuità. Disegno di M. J. Pacifico.",
+     "1 次元の収縮型ローレンツ写像。不連続点の両側に二つの枝がある。M. J. Pacifico による図。"),
+    ("Graph of a map of the interval with two curved branches separated by a dashed vertical line.",
+     "Gráfico de uma aplicação do intervalo com dois ramos curvos separados por uma reta vertical tracejada.",
+     "Grafico di una mappa dell'intervallo con due rami curvi separati da una retta verticale tratteggiata.",
+     "区間の写像のグラフ。破線の縦線で分けられた二つの曲がった枝。")),
+)
+
+# Further references printed after the source, as (labels by language or nothing, text, url).
+const FIG_SEE = ("see also ", "ver também ", "si veda anche ", "参照：")
+const ARAUJO_PACIFICO = (FIG_SEE, "V. Araújo, M. J. Pacifico, Three-Dimensional Flows, Ergebnisse der Mathematik und ihrer Grenzgebiete (3) 53, Springer 2010",
+                         "https://doi.org/10.1007/978-3-642-11414-4")
+const GNP_ARXIV = (nothing, "arXiv:1701.08743", "https://arxiv.org/abs/1701.08743")
+const FIG_EXTRA = Dict(
+    "lorenz-cusp" => [GNP_ARXIV, ARAUJO_PACIFICO],
+    "contracting-lorenz-map" => [GNP_ARXIV, ARAUJO_PACIFICO],
 )
 
 _esc(s) = replace(s, "&" => "&amp;", "<" => "&lt;", ">" => "&gt;", "\"" => "&quot;")
@@ -295,7 +325,11 @@ function hfun_figures(ids)
         file, w, h, src, url, caps, alts = FIGURES[id]
         path = "/assets/figures/$file"
         write(io, "<figure><a href=\"$path\"><img src=\"$path\" width=\"$w\" height=\"$h\" loading=\"lazy\" alt=\"$(_esc(alts[i]))\"></a>",
-              "<figcaption>$(_esc(caps[i]))$(lang == "ja" ? "" : " ")$(FIG_FROM[lang])<a href=\"$url\">$(_esc(src))</a>$(lang == "ja" ? "" : ".")</figcaption></figure>\n")
+              "<figcaption>$(_esc(caps[i]))$(lang == "ja" ? "" : " ")$(FIG_FROM[lang])<a href=\"$url\">$(_esc(src))</a>")
+        for (labels, text, u) in get(FIG_EXTRA, id, [])
+            write(io, lang == "ja" ? "、" : "; ", labels === nothing ? "" : labels[i], "<a href=\"$u\">$(_esc(text))</a>")
+        end
+        write(io, "$(lang == "ja" ? "" : ".")</figcaption></figure>\n")
     end
     write(io, "</div>\n")
     return String(take!(io))

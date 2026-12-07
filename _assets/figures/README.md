@@ -22,3 +22,5 @@ RigorousInvariantMeasures.jl documentation; captions and links are in `utils.jl`
 | rim-w-map.svg | RigorousInvariantMeasures.jl `main`, `docs/src/examples/W_map-10.svg` | copied |
 | rim-induced-lsv.svg | same, `docs/src/examples/Induced_LSV-6.svg` | copied |
 | rim-contracting-lorenz.svg | same, `docs/src/examples/2DContractingLorenz-4.svg` | copied |
+| lorenz-flow-cusp.png | arXiv:1701.08743, `L3Dcusp-eps-converted-to.pdf` (xfig, drawn by M. J. Pacifico) | pdftoppm, 1000 px, pngquant |
+| contracting-lorenz-map.png | arXiv:1701.08743, `Rovella-uni.pdf` (xfig, drawn by M. J. Pacifico) | pdftoppm, mirrored as `\reflectbox` prints it in the paper, 600 px, pngquant |

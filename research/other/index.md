@@ -7,7 +7,7 @@
 - **Holomorphic foliations.** My Ph.D. thesis, with Marco Abate in Pisa, was on index theorems of Lehmann-Suwa-Khanedani type, through partial holomorphic connections and extensions of foliations.
 - **Morse theory.** With Benci, towards a Morse theory on Banach spaces via ultrafunctions.
 
-{{figures cr3bp}}
+{{figures cr3bp lorenz-cusp contracting-lorenz-map}}
 
 ## Papers
 
