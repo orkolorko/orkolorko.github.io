@@ -8,6 +8,8 @@
 
 カラヴァッジョ『メドゥーサ』。出典：Google Cultural Institute の FAFPqU12CekL8Q（パブリックドメイン）。
 
+妻の Marília は [Casa Arte e Patrimônio](https://www.artepatrimonio.com/) の保存修復家です。
+
 # 学歴
 
 学部はミラノ・ビコッカ大学で、Leonardo Colzani の指導のもと、卒業論文 "La misura di Hausdorff e l'approssimazione diofantea"（ハウスドルフ測度とディオファントス近似）を書きました。

@@ -8,6 +8,8 @@ Meu nome é Isaia Nisoli; nasci na Itália, perto da cidade de Caravaggio, cidad
 
 Caravaggio, *Medusa*. Fonte: FAFPqU12CekL8Q no Google Cultural Institute (domínio público).
 
+Minha esposa, Marília, é conservadora-restauradora na [Casa Arte e Patrimônio](https://www.artepatrimonio.com/).
+
 # Formação acadêmica
 
 Fiz a graduação na Università di Milano-Bicocca sob a orientação de Leonardo Colzani, com uma monografia sobre "La misura di Hausdorff e l'approssimazione diofantea".

@@ -8,6 +8,8 @@ Mi chiamo Isaia Nisoli e sono nato in Italia, vicino a Caravaggio, la città da 
 
 Caravaggio, *Medusa*. Fonte: FAFPqU12CekL8Q su Google Cultural Institute (pubblico dominio).
 
+Mia moglie, Marília, è conservatrice-restauratrice alla [Casa Arte e Patrimônio](https://www.artepatrimonio.com/).
+
 # Percorso accademico
 
 Ho fatto la laurea triennale all'Università di Milano-Bicocca sotto la direzione di Leonardo Colzani, con una tesi su "La misura di Hausdorff e l'approssimazione diofantea".
