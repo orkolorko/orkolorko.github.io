@@ -20,4 +20,17 @@ Durante o doutorado comecei um trabalho paralelo em teoria ergódica, em colabor
 
 Desde novembro de 2013 estou no Instituto de Matemática da UFRJ; o registro completo está no meu [currículo](/pt/cv/).
 
-ORCID: [0000-0003-2474-594X](https://orcid.org/0000-0003-2474-594X)
+## Perfis
+
+Os artigos estão indexados como Isaia Nisoli ("Nisoli, Isaia", "Nisoli, I."); nos registros brasileiros também consto como Isaia Nisoli Alves dos Santos.
+
+[ORCID 0000-0003-2474-594X](https://orcid.org/0000-0003-2474-594X) ·
+[arXiv](https://arxiv.org/a/nisoli_i_1) ·
+[Google Scholar](https://scholar.google.com/citations?user=3vvtLCMAAAAJ) ·
+[zbMATH](https://zbmath.org/authors/nisoli.isaia) ·
+[MathSciNet](https://mathscinet.ams.org/mathscinet/MRAuthorID/954633) (MR Author ID 954633) ·
+[Scopus](https://www.scopus.com/authid/detail.uri?authorId=53880252500) (53880252500) ·
+[Web of Science](https://www.webofscience.com/wos/author/record/H-4383-2019) (H-4383-2019) ·
+[Lattes](http://lattes.cnpq.br/9060375863016440) ·
+[Mathematics Genealogy Project](https://www.mathgenealogy.org/id.php?id=152955) ·
+[GitHub](https://github.com/orkolorko)
