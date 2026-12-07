@@ -16,6 +16,10 @@ The code behind these papers is on the [software](/software/) page.
 
 ## Preprints
 
+- **Stationary densities of random maps with additive BV noise: existence, regularity and certified Ulam approximation** (2026)
+  M. J. Pacifico, R. Bioni Liberalquino, I. Nisoli
+  [arXiv:2612.06793](https://arxiv.org/abs/2612.06793)
+
 - **The reverse Ritz inclusion: computable bounds on the pseudospectra of an operator by those of a finite-rank compression** (2026)
   I. Nisoli
   [arXiv:2610.30530](https://arxiv.org/abs/2610.30530)
