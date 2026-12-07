@@ -7,7 +7,7 @@ The transfer operator of a map describes how measures evolve under the dynamics,
 - **The method.** With Galatolo I developed an elementary approach to the rigorous approximation of invariant measures, and applied it to two-dimensional Lorenz-like maps; with Galatolo and Saussol, to the speed of convergence to equilibrium and to escape rates. With Galatolo, Monge and Poloni we gave a general framework and the coarse-fine strategy, for systems satisfying a Lasota-Yorke inequality, with a posteriori estimates on the mixing time; it is implemented in [RigorousInvariantMeasures.jl](/software/).
 - **Beyond invariant measures.** Linear response (how the invariant measure changes with a parameter of the system), for expanding maps with Bahsoun, Galatolo and Niu and for intermittent maps with Taylor-Crush; diffusion coefficients for expanding maps; stationary measures of iterated function systems; and, with Galatolo and Lucarini, equivariant measures and linear response for nonautonomous systems.
 
-{{figures equivariant-measures lorenz2d intermittent}}
+{{figures u2d-henon u2d-lorenzlike equivariant-measures lorenz2d intermittent}}
 
 ## Papers
 

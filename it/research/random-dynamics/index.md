@@ -7,6 +7,6 @@ Una mappa perturbata dal rumore a ogni passo è un sistema dinamico aleatorio, i
 - **Il paesaggio di Lyapunov.** Con Galatolo, Lopez Vereau e Marangio abbiamo dato metodi efficienti per calcolare misure stazionarie ed esponenti di Lyapunov per famiglie di sistemi dinamici aleatori con rumore additivo regolare.
 - **Rumore guidato da catene di Markov.** Con Barrientos, e con Barrientos e Malicet, studiamo mappe aleatorie guidate da rumore markoviano invece che da un nucleo fissato, una rappresentazione integrale degli esponenti di Lyapunov e la continuità del massimo esponente di Lyapunov.
 
-{{figures lyapunov-sign mixing}}
+{{figures lyapunov-sign mixing u2d-contracting-lorenz}}
 
 Gli articoli e il codice sono nella [versione inglese di questa pagina](/research/random-dynamics/).

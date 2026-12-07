@@ -7,6 +7,6 @@
 - **方法。** Galatolo との共同研究で、不変測度の精度保証付き近似への初等的なアプローチを開発し、2次元ローレンツ型写像に適用しました。Galatolo、Saussol とは、平衡状態への収束の速さと脱出率に適用しました。Galatolo、Monge、Poloni とは、ラソタ・ヨーク不等式を満たす系に対する一般的な枠組みと coarse-fine 戦略を、混合時間の事後評価とともに与えました。これは [RigorousInvariantMeasures.jl](/ja/software/) に実装されています。
 - **不変測度を超えて。** 線形応答（系のパラメータとともに不変測度がどう変わるか）を、拡大写像について Bahsoun、Galatolo、Niu と、間欠写像について Taylor-Crush と研究しました。ほかに拡大写像の拡散係数、反復関数系の定常測度、そして Galatolo、Lucarini と非自励系の同変測度と線形応答を研究しました。
 
-{{figures equivariant-measures lorenz2d intermittent}}
+{{figures u2d-henon u2d-lorenzlike equivariant-measures lorenz2d intermittent}}
 
 論文とコードは[このページの英語版](/research/invariant-measures/)にあります。
