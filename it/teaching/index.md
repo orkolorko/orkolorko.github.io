@@ -28,6 +28,6 @@ Nei corsi di dottorato e di laurea magistrale: Teoria Ergodica, Teoria Ergodica 
 
 Dottorandi alla UFRJ:
 
-- Charles Edgar Lopez Vereau, dottorato nel 2024: *Rigorous computer assisted estimates of Lyapunov exponents for a family of unimodal maps with Gaussian noise*.
+- Charles Edgar Lopez Vereau, dottorato nel 2024: *Rigorous computer assisted estimates of Lyapunov exponents for a family of unimodal maps with Gaussian noise*; codice: [PlateauExperiment.jl](https://github.com/orkolorko/PlateauExperiment.jl).
 - João Henrique Lírio da Silva, dottorato nel 2026: *Computational Approaches to the Study of Chaotic Dynamical Systems*.
 - Talita Araújo, in corso.
