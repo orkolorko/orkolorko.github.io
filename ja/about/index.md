@@ -20,4 +20,17 @@
 
 2013年11月からUFRJ数学研究所に所属しています。詳しい経歴は[履歴書](/ja/cv/)にあります。
 
-ORCID: [0000-0003-2474-594X](https://orcid.org/0000-0003-2474-594X)
+## プロフィール
+
+論文は Isaia Nisoli（"Nisoli, Isaia"、"Nisoli, I."）の名前で索引されています。ブラジルの公的記録では Isaia Nisoli Alves dos Santos としても登録されています。
+
+[ORCID 0000-0003-2474-594X](https://orcid.org/0000-0003-2474-594X) ·
+[arXiv](https://arxiv.org/a/nisoli_i_1) ·
+[Google Scholar](https://scholar.google.com/citations?user=3vvtLCMAAAAJ) ·
+[zbMATH](https://zbmath.org/authors/nisoli.isaia) ·
+[MathSciNet](https://mathscinet.ams.org/mathscinet/MRAuthorID/954633) (MR Author ID 954633) ·
+[Scopus](https://www.scopus.com/authid/detail.uri?authorId=53880252500) (53880252500) ·
+[Web of Science](https://www.webofscience.com/wos/author/record/H-4383-2019) (H-4383-2019) ·
+[Lattes](http://lattes.cnpq.br/9060375863016440) ·
+[Mathematics Genealogy Project](https://www.mathgenealogy.org/id.php?id=152955) ·
+[GitHub](https://github.com/orkolorko)
