@@ -8,4 +8,6 @@ Além da medida invariante, o espectro do operador de transferência carrega as 
 - **A aplicação de Gauss.** Para o operador de transferência da aplicação de Gauss, o operador de Gauss-Kuzmin-Wirsing, certifiquei os primeiros 50 autovalores não nulos com pelo menos 90 casas decimais.
 - **Pseudoespectros a partir de uma compressão.** Cotas computáveis para os pseudoespectros de um operador em termos dos de uma compressão de posto finito.
 
+{{figures resolvent-map pseudospectrum gkw}}
+
 Os artigos e o código estão na [versão em inglês desta página](/research/transfer-operator-spectra/).

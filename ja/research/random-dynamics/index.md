@@ -7,4 +7,6 @@
 - **リアプノフ・ランドスケープ。** Galatolo、Lopez Vereau、Marangio との共同研究で、滑らかな加法的ノイズをもつランダム力学系の族について、定常測度とリアプノフ指数を計算する効率的な方法を与えました。
 - **マルコフ型ノイズ。** Barrientos と、また Barrientos、Malicet と、固定された核ではなくマルコフ型ノイズで駆動されるランダム写像、リアプノフ指数の積分表示、最大リアプノフ指数の連続性を研究しています。
 
+{{figures lyapunov-sign mixing}}
+
 論文とコードは[このページの英語版](/research/random-dynamics/)にあります。

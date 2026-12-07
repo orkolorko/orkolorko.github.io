@@ -10,4 +10,6 @@ Aggiungere rumore a un sistema caotico può renderlo più regolare: l'esponente 
 - **Periodicità statistica.** Con Sato colleghiamo il comportamento pseudoperiodico osservato nell'ordine indotto dal rumore alle risonanze di Ruelle-Pollicott dell'operatore di trasferimento annealed, indipendentemente dalla stabilità dinamica; renderlo rigoroso è lo scopo del lavoro sugli [spettri di operatori di trasferimento](/it/research/transfer-operator-spectra/).
 - **Rumore più generale.** Con Barrientos e Malicet studiamo mappe aleatorie guidate da rumore markoviano invece che da un nucleo fissato, e la continuità del massimo esponente di Lyapunov: si veda [sistemi dinamici aleatori](/it/research/random-dynamics/).
 
+{{figures bz-lyapunov nio-phase-diagram nio-lyapunov-resonances lasota-mackey}}
+
 Gli articoli e il codice sono nella [versione inglese di questa pagina](/research/noise-induced-order/).

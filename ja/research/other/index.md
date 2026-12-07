@@ -7,4 +7,6 @@
 - **正則葉層。** ピサで Marco Abate の指導のもとに書いた博士論文は、部分正則接続と葉層の拡張を通じた、Lehmann-Suwa-Khanedani 型の指数定理に関するものです。
 - **モース理論。** Benci と、ultrafunction を用いたバナッハ空間上のモース理論に向けて研究しました。
 
+{{figures cr3bp}}
+
 論文は[このページの英語版](/research/other/)にあります。

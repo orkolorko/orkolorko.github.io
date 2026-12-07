@@ -8,6 +8,8 @@ Beyond the invariant measure, the spectrum of the transfer operator carries the 
 - **The Gauss map.** For the transfer operator of the Gauss map, the Gauss-Kuzmin-Wirsing operator, I certified the first 50 nonzero eigenvalues to at least 90 decimal digits.
 - **Pseudospectra from a compression.** Computable bounds on the pseudospectra of an operator in terms of those of a finite-rank compression.
 
+{{figures resolvent-map pseudospectrum gkw}}
+
 ## Papers
 
 - I. Nisoli, *The reverse Ritz inclusion: computable bounds on the pseudospectra of an operator by those of a finite-rank compression*, [arXiv:2610.30530](https://arxiv.org/abs/2610.30530) (2026).

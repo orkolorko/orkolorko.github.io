@@ -12,5 +12,11 @@
   }
   .lang-switch {margin-bottom: 1rem; letter-spacing: 0.05em;}
   .lang-switch .lang-current {font-weight: bold;}
+  .figs {display: grid; grid-template-columns: 1fr; gap: 1.2rem; margin: 1.5rem 0;}
+  @media (min-width: 700px) { .figs {grid-template-columns: 1fr 1fr;} .figs.figs-one {grid-template-columns: 1fr; max-width: 640px;} }
+  .figs figure {margin: 0;}
+  .franklin-content .figs img {max-height: 85vh; object-fit: contain;}
+  .franklin-content .figs img {width: 100%; height: auto; padding: 0; border-radius: 0;}
+  .figs figcaption {font-size: 0.82rem; line-height: 1.35; color: #555; margin-top: 0.35rem;}
 </style>
 <link rel="icon" href="/assets/favicon.png">

@@ -7,6 +7,8 @@
 - **Holomorphic foliations.** My Ph.D. thesis, with Marco Abate in Pisa, was on index theorems of Lehmann-Suwa-Khanedani type, through partial holomorphic connections and extensions of foliations.
 - **Morse theory.** With Benci, towards a Morse theory on Banach spaces via ultrafunctions.
 
+{{figures cr3bp}}
+
 ## Papers
 
 - N. Hiraiwa, M. Bando, I. Nisoli, Y. Sato, *Designing robust trajectories by lobe dynamics in low-dimensional Hamiltonian systems*, Phys. Rev. Research 6 (2024), [arXiv:2404.00721](https://arxiv.org/abs/2404.00721).

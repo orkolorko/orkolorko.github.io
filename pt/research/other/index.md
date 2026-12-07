@@ -7,4 +7,6 @@
 - **Folheações holomorfas.** Minha tese de doutorado, com Marco Abate em Pisa, foi sobre teoremas de índice do tipo Lehmann-Suwa-Khanedani, por meio de conexões holomorfas parciais e extensões de folheações.
 - **Teoria de Morse.** Com Benci, rumo a uma teoria de Morse em espaços de Banach via ultrafunções.
 
+{{figures cr3bp}}
+
 Os artigos estão na [versão em inglês desta página](/research/other/).
