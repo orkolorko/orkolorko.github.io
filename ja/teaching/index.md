@@ -28,6 +28,6 @@
 
 UFRJ の博士課程の学生：
 
-- Charles Edgar Lopez Vereau、2024年博士：*Rigorous computer assisted estimates of Lyapunov exponents for a family of unimodal maps with Gaussian noise*。コード：[PlateauExperiment.jl](https://github.com/orkolorko/PlateauExperiment.jl)。
+- Charles Edgar Lopez Vereau、2024年博士：*Rigorous computer assisted estimates of Lyapunov exponents for a family of unimodal maps with Gaussian noise*（[PDF](/assets/theses/vereau-2024-lyapunov-unimodal-gaussian-noise.pdf)）。コード：[PlateauExperiment.jl](https://github.com/orkolorko/PlateauExperiment.jl)。
 - João Henrique Lírio da Silva、2026年博士：*Computational Approaches to the Study of Chaotic Dynamical Systems*。
 - Talita Araújo、在籍中。

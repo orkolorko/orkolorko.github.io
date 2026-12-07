@@ -28,6 +28,6 @@ Na pós-graduação: Teoria Ergódica, Teoria Ergódica Diferenciável, Topologi
 
 Doutorandos na UFRJ:
 
-- Charles Edgar Lopez Vereau, doutorado em 2024: *Rigorous computer assisted estimates of Lyapunov exponents for a family of unimodal maps with Gaussian noise*; código: [PlateauExperiment.jl](https://github.com/orkolorko/PlateauExperiment.jl).
+- Charles Edgar Lopez Vereau, doutorado em 2024: *Rigorous computer assisted estimates of Lyapunov exponents for a family of unimodal maps with Gaussian noise* ([PDF](/assets/theses/vereau-2024-lyapunov-unimodal-gaussian-noise.pdf)); código: [PlateauExperiment.jl](https://github.com/orkolorko/PlateauExperiment.jl).
 - João Henrique Lírio da Silva, doutorado em 2026: *Computational Approaches to the Study of Chaotic Dynamical Systems*.
 - Talita Araújo, em andamento.
