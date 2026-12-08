@@ -18,7 +18,7 @@ Anche la laurea specialistica è stata all'Università di Milano-Bicocca, sotto 
 
 La tesi di dottorato è stata svolta sotto la direzione di [Marco Abate](https://pagine.dm.unipi.it/abate/) all'Università di Pisa: [A general approach to Lehmann-Suwa-Khanedani index theorems: partial holomorphic connections and extensions of foliations](/assets/tesi.pdf) (in inglese).
 
-Durante il dottorato ho cominciato un lavoro parallelo in teoria ergodica, in collaborazione con [Stefano Galatolo](http://users.dma.unipi.it/galatolo/), da cui è nato il mio principale tema di ricerca attuale: **metodi computazionali rigorosi per la teoria ergodica**.
+Durante il dottorato ho cominciato un lavoro parallelo in teoria ergodica, in collaborazione con [Stefano Galatolo](http://users.dma.unipi.it/galatolo/), da cui è nato il mio principale tema di ricerca attuale: **metodi computazionali certificati per la teoria ergodica**.
 
 Dal novembre 2013 sono all'Instituto de Matemática della UFRJ; il quadro completo è nel mio [curriculum vitae](/it/cv/).
 

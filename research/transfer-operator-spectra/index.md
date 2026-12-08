@@ -4,7 +4,7 @@
 
 Beyond the invariant measure, the spectrum of the transfer operator carries the rates of mixing and the Ruelle-Pollicott resonances, which govern how correlations decay and, in [noise-induced order](/research/noise-induced-order/), the statistical periodicity of the system. I work on certified enclosures of these eigenvalues and resonances, computed from finite-dimensional discretisations in ball arithmetic.
 
-- **Resonances through pseudospectra.** With Blumenthal and Taylor-Crush we gave a pseudospectral approach to the rigorous numerical estimation of resonances of transfer operators.
+- **Resonances through pseudospectra.** With Blumenthal and Taylor-Crush we gave a pseudospectral approach to the certified numerical estimation of resonances of transfer operators.
 - **The Gauss map.** For the transfer operator of the Gauss map, the Gauss-Kuzmin-Wirsing operator, I certified the first 50 nonzero eigenvalues to at least 90 decimal digits.
 - **Pseudospectra from a compression.** Computable bounds on the pseudospectra of an operator in terms of those of a finite-rank compression.
 

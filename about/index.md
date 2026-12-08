@@ -18,7 +18,7 @@ My Master was also at Università di Milano-Bicocca, under the direction of [Ale
 
 My Ph.D. thesis was done under the direction of [Marco Abate](https://pagine.dm.unipi.it/abate/) at Università di Pisa: [A general approach to Lehmann-Suwa-Khanedani index theorems: partial holomorphic connections and extensions of foliations](/assets/tesi.pdf).
 
-During my Ph.D. I started a parallel work in ergodic theory, collaborating with [Stefano Galatolo](http://users.dma.unipi.it/galatolo/), from which my current main research interest was born: **rigorous computational methods for ergodic theory**.
+During my Ph.D. I started a parallel work in ergodic theory, collaborating with [Stefano Galatolo](http://users.dma.unipi.it/galatolo/), from which my current main research interest was born: **certified computational methods for ergodic theory**.
 
 Since November 2013 I have been at the Instituto de Matemática of UFRJ; the full record is in my [curriculum vitae](/cv/).
 

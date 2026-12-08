@@ -18,7 +18,7 @@ O mestrado também foi na Università di Milano-Bicocca, sob a orientação de [
 
 A tese de doutorado foi orientada por [Marco Abate](https://pagine.dm.unipi.it/abate/) na Università di Pisa: [A general approach to Lehmann-Suwa-Khanedani index theorems: partial holomorphic connections and extensions of foliations](/assets/tesi.pdf).
 
-Durante o doutorado comecei um trabalho paralelo em teoria ergódica, em colaboração com [Stefano Galatolo](http://users.dma.unipi.it/galatolo/), de onde nasceu meu principal tema de pesquisa atual: **métodos computacionais rigorosos para a teoria ergódica**.
+Durante o doutorado comecei um trabalho paralelo em teoria ergódica, em colaboração com [Stefano Galatolo](http://users.dma.unipi.it/galatolo/), de onde nasceu meu principal tema de pesquisa atual: **métodos computacionais certificados para a teoria ergódica**.
 
 Desde novembro de 2013 estou no Instituto de Matemática da UFRJ; o registro completo está no meu [currículo](/pt/cv/).
 

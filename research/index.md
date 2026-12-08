@@ -2,12 +2,12 @@
 
 # Research
 
-I work on computer-assisted proofs in ergodic theory: rigorous computational methods that prove statements about the statistical properties of dynamical systems and stochastic processes, such as invariant and stationary measures, Lyapunov exponents, linear response and the spectra of transfer operators. The tools come from three places: dynamical systems and ergodic theory, functional analysis (discretisation schemes, spectral properties of regularising operators) and rigorous numerical analysis (rigorous linear algebra, rigorous methods for ODEs).
+I work on computer-assisted proofs in ergodic theory: certified computational methods that prove statements about the statistical properties of dynamical systems and stochastic processes, such as invariant and stationary measures, Lyapunov exponents, linear response and the spectra of transfer operators. The tools come from three places: dynamical systems and ergodic theory, functional analysis (discretisation schemes, spectral properties of regularising operators) and certified numerical analysis (certified linear algebra, certified methods for ODEs).
 
 ## Research interests
 
 - [Noise-induced order](/research/noise-induced-order/): how adding noise to a chaotic system can make it more regular, from computer-assisted proofs of existence to proofs by hand and to the resonances behind its statistical periodicity.
-- [Rigorous approximation of invariant measures](/research/invariant-measures/): Ulam-type discretisations of transfer operators with certified error bounds, linear response, diffusion coefficients and convergence to equilibrium.
+- [Certified approximation of invariant measures](/research/invariant-measures/): Ulam-type discretisations of transfer operators with certified error bounds, linear response, diffusion coefficients and convergence to equilibrium.
 - [Spectra of transfer operators](/research/transfer-operator-spectra/): certified enclosures of eigenvalues, resonances and pseudospectra, with the Gauss-Kuzmin-Wirsing operator as a test case.
 - [Random dynamical systems and Lyapunov exponents](/research/random-dynamics/): stationary measures and Lyapunov exponents of random maps, and the structure of random maps driven by Markov noise.
 - [Other work](/research/other/): holomorphic foliations, shrinking targets and the logarithm law, trajectory design.
