@@ -13,7 +13,7 @@ Minha pesquisa é sobre provas assistidas por computador em teoria ergódica: m�
 - [Palestras](/pt/talks/)
 - [Ensino](/pt/teaching/)
 - [Currículo](/pt/cv/) · [Sobre mim](/pt/about/)
-- [GitHub](https://github.com/orkolorko) · [ORCID](https://orcid.org/0000-0003-2474-594X)
+- [GitHub](https://github.com/orkolorko) · [ORCID](https://orcid.org/0000-0003-2474-594X) · [Harvard Dataverse](https://dataverse.harvard.edu/dataverse/isaianisoli)
 
 ## Contato
 
