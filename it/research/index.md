@@ -4,6 +4,8 @@
 
 Mi occupo di dimostrazioni assistite dal calcolatore in teoria ergodica: metodi computazionali certificati che dimostrano enunciati sulle proprietà statistiche di sistemi dinamici e processi stocastici, come misure invarianti e stazionarie, esponenti di Lyapunov, risposta lineare e spettri di operatori di trasferimento. Gli strumenti vengono da tre ambiti: sistemi dinamici e teoria ergodica, analisi funzionale (schemi di discretizzazione, proprietà spettrali di operatori regolarizzanti) e analisi numerica certificata (algebra lineare certificata, metodi certificati per le equazioni differenziali ordinarie).
 
+*Una nota sulla terminologia.* Oggi scrivo *certificato* dove prima scrivevo *rigoroso*. Un calcolo certificato restituisce ogni risultato insieme a un'inclusione che contiene, in modo dimostrato, il valore esatto: un intervallo o una palla calcolati con arrotondamento verso l'esterno, con stime dimostrate degli errori di troncamento e di discretizzazione. *Rigoroso* descrive il livello di un argomento, e ogni dimostrazione deve raggiungerlo; *certificato* indica la garanzia associata ai numeri che un calcolo produce. I titoli di articoli e seminari, e nomi di pacchetti come RigorousInvariantMeasures.jl, mantengono la formulazione originale.
+
 ## Temi di ricerca
 
 - [Ordine indotto dal rumore](/it/research/noise-induced-order/): come l'aggiunta di rumore a un sistema caotico possa renderlo più regolare, dalle dimostrazioni di esistenza assistite dal calcolatore alle dimostrazioni analitiche e alle risonanze che stanno dietro alla sua periodicità statistica.

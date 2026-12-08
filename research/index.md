@@ -4,6 +4,8 @@
 
 I work on computer-assisted proofs in ergodic theory: certified computational methods that prove statements about the statistical properties of dynamical systems and stochastic processes, such as invariant and stationary measures, Lyapunov exponents, linear response and the spectra of transfer operators. The tools come from three places: dynamical systems and ergodic theory, functional analysis (discretisation schemes, spectral properties of regularising operators) and certified numerical analysis (certified linear algebra, certified methods for ODEs).
 
+*A note on terminology.* I now write *certified* where I used to write *rigorous*. A certified computation returns each result together with an enclosure that provably contains the exact value: an interval or a ball computed with outward rounding, with proved bounds on the truncation and discretisation errors. *Rigorous* describes the standard of an argument, and every proof should meet it; *certified* names the guarantee attached to the numbers a computation outputs. Titles of papers and talks, and package names such as RigorousInvariantMeasures.jl, keep their original wording.
+
 ## Research interests
 
 - [Noise-induced order](/research/noise-induced-order/): how adding noise to a chaotic system can make it more regular, from computer-assisted proofs of existence to proofs by hand and to the resonances behind its statistical periodicity.
