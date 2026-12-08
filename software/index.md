@@ -33,6 +33,7 @@ The computations in my papers are done in [Julia](https://julialang.org), mostly
 
 {{figures u2d-lorenzlike-large}}
 
+- [DiffusionExperiments.jl](https://github.com/orkolorko/DiffusionExperiments.jl): certified enclosures of the asymptotic variance of Birkhoff sums, the computations of a paper with J. Lírio and S. Galatolo, *High-accuracy certified computation of diffusion coefficients for deterministic and random dynamical systems* ([arXiv:2612.09220](https://arxiv.org/abs/2612.09220)).
 - [PlateauExperiment.jl](https://github.com/orkolorko/PlateauExperiment.jl): an experiment on the Plateau map, for C. Lopez Vereau's thesis.
 - [UnimodalNIO](https://github.com/orkolorko/UnimodalNIO): the numerical experiments of *How does noise induce order?*
 - [LinearResponseNonlinearity](https://github.com/orkolorko/LinearResponseNonlinearity): Sage code for *A rigorous computational approach to linear response*.

@@ -16,6 +16,10 @@ The code behind these papers is on the [software](/software/) page.
 
 ## Preprints
 
+- **High-accuracy certified computation of diffusion coefficients for deterministic and random dynamical systems** (2026)
+  J. Lírio, I. Nisoli, S. Galatolo
+  [arXiv:2612.09220](https://arxiv.org/abs/2612.09220)
+
 - **Stationary densities of random maps with additive BV noise: existence, regularity and certified Ulam approximation** (2026)
   M. J. Pacifico, R. Bioni Liberalquino, I. Nisoli
   [arXiv:2612.06793](https://arxiv.org/abs/2612.06793) | [Data](https://doi.org/10.7910/DVN/2OTJ8O)
