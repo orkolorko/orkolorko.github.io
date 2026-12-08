@@ -28,3 +28,6 @@ RigorousInvariantMeasures.jl documentation; captions and links are in `utils.jl`
 | u2d-lorenzlike.png | arXiv:2612.06793, `figures.density_lorenz_a51-512_d12.fb62b20.ibis.pdf` (ξ = 51/256) | pdftoppm, 1000 px, pngquant |
 | u2d-contracting-lorenz.png | arXiv:2612.06793, `figures.density_mlorenz_rho18-5_a51-256_d12.fb62b20.ibis.pdf` (ξ = 51/128) | pdftoppm, 1000 px, pngquant |
 | u2d-lorenzlike-large-noise.png | arXiv:2612.06793, `figures.density_lorenz_a77-256_d12.fb62b20.ibis.pdf` (ξ = 77/128) | pdftoppm, 1000 px, pngquant |
+| diffusion-variance-noise.png | arXiv:2612.09220, `images/sigma2_vs_noise.pdf` | pdftoppm, 1200 px, pngquant |
+| diffusion-clt-histograms.png | arXiv:2612.09220, `images/birkhoff_histograms.pdf` | pdftoppm, 1200 px, pngquant |
+| diffusion-density-poisson.png | arXiv:2612.09220, `images/density_poisson.pdf` | pdftoppm, 1200 px, pngquant |
