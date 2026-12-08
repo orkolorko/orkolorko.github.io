@@ -11,10 +11,10 @@ A map perturbed by noise at each step is a random dynamical system, whose statis
 
 ## Papers
 
-- M. J. Pacifico, R. Bioni Liberalquino, I. Nisoli, *Stationary densities of random maps with additive BV noise: existence, regularity and certified Ulam approximation*, [arXiv:2612.06793](https://arxiv.org/abs/2612.06793) (2026).
+- M. J. Pacifico, R. Bioni Liberalquino, I. Nisoli, *Stationary densities of random maps with additive BV noise: existence, regularity and certified Ulam approximation*, [arXiv:2612.06793](https://arxiv.org/abs/2612.06793), [data](https://doi.org/10.7910/DVN/2OTJ8O) (2026).
 - P. G. Barrientos, I. Nisoli, D. Malicet, *(co)Quasi-irreducible and (co)expanding random maps*, [arXiv:2608.18372](https://arxiv.org/abs/2608.18372) (2026).
 - P. G. Barrientos, I. Nisoli, *Integral representation of Lyapunov exponents*, [arXiv:2604.13376](https://arxiv.org/abs/2604.13376) (2026).
-- S. Galatolo, C. Lopez Vereau, L. Marangio, I. Nisoli, *Efficient computation of stationary measures and the Lyapunov landscape for families of random dynamical systems with smooth additive noise*, SIAM J. Appl. Dyn. Syst. 25 (2026), [arXiv:2508.03895](https://arxiv.org/abs/2508.03895).
+- S. Galatolo, C. Lopez Vereau, L. Marangio, I. Nisoli, *Efficient computation of stationary measures and the Lyapunov landscape for families of random dynamical systems with smooth additive noise*, SIAM J. Appl. Dyn. Syst. 25 (2026), [arXiv:2508.03895](https://arxiv.org/abs/2508.03895), [data](https://doi.org/10.7910/DVN/ULY0WR).
 - A. Blumenthal, I. Nisoli, *Noise induced order for skew-products over a non-uniformly expanding base*, Nonlinearity 35 (2022), [arXiv:2109.12183](https://arxiv.org/abs/2109.12183).
 
 ## Code

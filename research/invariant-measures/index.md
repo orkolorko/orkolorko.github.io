@@ -11,7 +11,7 @@ The transfer operator of a map describes how measures evolve under the dynamics,
 
 ## Papers
 
-- M. J. Pacifico, R. Bioni Liberalquino, I. Nisoli, *Stationary densities of random maps with additive BV noise: existence, regularity and certified Ulam approximation*, [arXiv:2612.06793](https://arxiv.org/abs/2612.06793) (2026).
+- M. J. Pacifico, R. Bioni Liberalquino, I. Nisoli, *Stationary densities of random maps with additive BV noise: existence, regularity and certified Ulam approximation*, [arXiv:2612.06793](https://arxiv.org/abs/2612.06793), [data](https://doi.org/10.7910/DVN/2OTJ8O) (2026).
 - S. Galatolo, V. Lucarini, I. Nisoli, *Ulam approximation for nonautonomous systems: equivariant measures and linear response*, J. Comput. Phys. 570 (2027), [arXiv:2606.02889](https://arxiv.org/abs/2606.02889).
 - I. Nisoli, T. Taylor-Crush, *Rigorous computation of linear response for intermittent maps*, J. Stat. Phys. 190 (2023), [arXiv:2201.03923](https://arxiv.org/abs/2201.03923).
 - S. Galatolo, M. Monge, I. Nisoli, F. Poloni, *A general framework for the rigorous computation of invariant densities and the coarse-fine strategy*, Chaos Solitons Fractals 170 (2023), [arXiv:2212.05017](https://arxiv.org/abs/2212.05017).

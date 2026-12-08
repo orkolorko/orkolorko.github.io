@@ -12,9 +12,9 @@ Beyond the invariant measure, the spectrum of the transfer operator carries the 
 
 ## Papers
 
-- I. Nisoli, *The reverse Ritz inclusion: computable bounds on the pseudospectra of an operator by those of a finite-rank compression*, [arXiv:2610.30530](https://arxiv.org/abs/2610.30530) (2026).
-- I. Nisoli, *Certified spectral approximation of transfer operators and the Gauss map*, [arXiv:2602.19435](https://arxiv.org/abs/2602.19435) (2026).
-- A. Blumenthal, I. Nisoli, T. Taylor-Crush, *A pseudospectral approach to rigorous numerical estimation of resonances of transfer operators*, to appear in Found. Comput. Math., [arXiv:2507.09021](https://arxiv.org/abs/2507.09021) (2025).
+- I. Nisoli, *The reverse Ritz inclusion: computable bounds on the pseudospectra of an operator by those of a finite-rank compression*, [arXiv:2610.30530](https://arxiv.org/abs/2610.30530), [data](https://doi.org/10.7910/DVN/HOZFS8) (2026).
+- I. Nisoli, *Certified spectral approximation of transfer operators and the Gauss map*, [arXiv:2602.19435](https://arxiv.org/abs/2602.19435), [data](https://doi.org/10.7910/DVN/HKM3Y2) (2026).
+- A. Blumenthal, I. Nisoli, T. Taylor-Crush, *A pseudospectral approach to rigorous numerical estimation of resonances of transfer operators*, to appear in Found. Comput. Math., [arXiv:2507.09021](https://arxiv.org/abs/2507.09021), data: [perturbed doubling map](https://doi.org/10.7910/DVN/AKKVZT), [Blaschke product](https://doi.org/10.7910/DVN/QFAIJL) (2025).
 
 ## Code
 

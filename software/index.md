@@ -29,7 +29,7 @@ The computations in my papers are done in [Julia](https://julialang.org), mostly
 ## Code of the papers
 
 - [GKWExperiments.jl](https://github.com/orkolorko/GKWExperiments.jl): *Certified spectral approximation of transfer operators and the Gauss map*; data on Harvard Dataverse, [doi:10.7910/DVN/HKM3Y2](https://doi.org/10.7910/DVN/HKM3Y2).
-- [RigorousUlam2D.jl](https://github.com/orkolorko/RigorousUlam2D.jl) ([documentation](https://orkolorko.github.io/RigorousUlam2D.jl/dev/), [Zenodo](https://doi.org/10.5281/zenodo.24709291)): certified Ulam approximation of the stationary density of a map of the two-torus with additive uniform noise, the computations of a paper with M. J. Pacífico and R. Bioni Liberalquino, *Stationary densities of random maps with additive BV noise: existence, regularity and certified Ulam approximation*; the data, doi:10.7910/DVN/2OTJ8O, are under review at Harvard Dataverse.
+- [RigorousUlam2D.jl](https://github.com/orkolorko/RigorousUlam2D.jl) ([documentation](https://orkolorko.github.io/RigorousUlam2D.jl/dev/), [Zenodo](https://doi.org/10.5281/zenodo.24709291)): certified Ulam approximation of the stationary density of a map of the two-torus with additive uniform noise, the computations of a paper with M. J. Pacífico and R. Bioni Liberalquino, *Stationary densities of random maps with additive BV noise: existence, regularity and certified Ulam approximation*; data on Harvard Dataverse, [doi:10.7910/DVN/2OTJ8O](https://doi.org/10.7910/DVN/2OTJ8O).
 
 {{figures u2d-lorenzlike-large}}
 

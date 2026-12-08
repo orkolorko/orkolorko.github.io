@@ -18,11 +18,11 @@ The code behind these papers is on the [software](/software/) page.
 
 - **Stationary densities of random maps with additive BV noise: existence, regularity and certified Ulam approximation** (2026)
   M. J. Pacifico, R. Bioni Liberalquino, I. Nisoli
-  [arXiv:2612.06793](https://arxiv.org/abs/2612.06793)
+  [arXiv:2612.06793](https://arxiv.org/abs/2612.06793) | [Data](https://doi.org/10.7910/DVN/2OTJ8O)
 
 - **The reverse Ritz inclusion: computable bounds on the pseudospectra of an operator by those of a finite-rank compression** (2026)
   I. Nisoli
-  [arXiv:2610.30530](https://arxiv.org/abs/2610.30530)
+  [arXiv:2610.30530](https://arxiv.org/abs/2610.30530) | [Data](https://doi.org/10.7910/DVN/HOZFS8)
 
 - **(co)Quasi-irreducible and (co)expanding random maps** (2026)
   P. G. Barrientos, I. Nisoli, D. Malicet
@@ -38,12 +38,12 @@ The code behind these papers is on the [software](/software/) page.
 
 - **Certified spectral approximation of transfer operators and the Gauss map** (2026)
   I. Nisoli
-  [arXiv:2602.19435](https://arxiv.org/abs/2602.19435)
+  [arXiv:2602.19435](https://arxiv.org/abs/2602.19435) | [Data](https://doi.org/10.7910/DVN/HKM3Y2)
 
 - **A pseudospectral approach to rigorous numerical estimation of resonances of transfer operators** (2025)
   A. Blumenthal, I. Nisoli, T. Taylor-Crush
   To appear in *Foundations of Computational Mathematics*
-  [arXiv:2507.09021](https://arxiv.org/abs/2507.09021)
+  [arXiv:2507.09021](https://arxiv.org/abs/2507.09021) | Data: [perturbed doubling map](https://doi.org/10.7910/DVN/AKKVZT), [Blaschke product](https://doi.org/10.7910/DVN/QFAIJL)
 
 ## Published papers
 
@@ -55,7 +55,7 @@ The code behind these papers is on the [software](/software/) page.
 - **Efficient computation of stationary measures and the Lyapunov landscape for families of random dynamical systems with smooth additive noise** (2026)
   S. Galatolo, C. Lopez Vereau, L. Marangio, I. Nisoli
   *SIAM Journal on Applied Dynamical Systems* 25, 1397–1438
-  [doi](https://doi.org/10.1137/25m1786441) | [arXiv:2508.03895](https://arxiv.org/abs/2508.03895)
+  [doi](https://doi.org/10.1137/25m1786441) | [arXiv:2508.03895](https://arxiv.org/abs/2508.03895) | [Data](https://doi.org/10.7910/DVN/ULY0WR)
 
 - **Designing robust trajectories by lobe dynamics in low-dimensional Hamiltonian systems** (2024)
   N. Hiraiwa, M. Bando, I. Nisoli, Y. Sato
