@@ -11,6 +11,7 @@ A map perturbed by noise at each step is a random dynamical system, whose statis
 
 ## Papers
 
+- J. Lírio, I. Nisoli, S. Galatolo, *High-accuracy certified computation of diffusion coefficients for deterministic and random dynamical systems*, [arXiv:2612.09220](https://arxiv.org/abs/2612.09220) (2026).
 - M. J. Pacifico, R. Bioni Liberalquino, I. Nisoli, *Stationary densities of random maps with additive BV noise: existence, regularity and certified Ulam approximation*, [arXiv:2612.06793](https://arxiv.org/abs/2612.06793) (2026).
 - P. G. Barrientos, I. Nisoli, D. Malicet, *(co)Quasi-irreducible and (co)expanding random maps*, [arXiv:2608.18372](https://arxiv.org/abs/2608.18372) (2026).
 - P. G. Barrientos, I. Nisoli, *Integral representation of Lyapunov exponents*, [arXiv:2604.13376](https://arxiv.org/abs/2604.13376) (2026).

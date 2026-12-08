@@ -11,6 +11,7 @@ The transfer operator of a map describes how measures evolve under the dynamics,
 
 ## Papers
 
+- J. Lírio, I. Nisoli, S. Galatolo, *High-accuracy certified computation of diffusion coefficients for deterministic and random dynamical systems*, [arXiv:2612.09220](https://arxiv.org/abs/2612.09220) (2026).
 - M. J. Pacifico, R. Bioni Liberalquino, I. Nisoli, *Stationary densities of random maps with additive BV noise: existence, regularity and certified Ulam approximation*, [arXiv:2612.06793](https://arxiv.org/abs/2612.06793) (2026).
 - S. Galatolo, V. Lucarini, I. Nisoli, *Ulam approximation for nonautonomous systems: equivariant measures and linear response*, J. Comput. Phys. 570 (2027), [arXiv:2606.02889](https://arxiv.org/abs/2606.02889).
 - I. Nisoli, T. Taylor-Crush, *Rigorous computation of linear response for intermittent maps*, J. Stat. Phys. 190 (2023), [arXiv:2201.03923](https://arxiv.org/abs/2201.03923).
