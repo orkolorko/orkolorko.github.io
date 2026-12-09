@@ -1,1 +1,131 @@
-<!doctype html> <html lang=ja > <meta charset=UTF-8 > <meta name=viewport  content="width=device-width, initial-scale=1"> <link rel=alternate  hreflang=en  href="https://orkolorko.github.io/research/invariant-measures/"> <link rel=alternate  hreflang=pt  href="https://orkolorko.github.io/pt/research/invariant-measures/"> <link rel=alternate  hreflang=it  href="https://orkolorko.github.io/it/research/invariant-measures/"> <link rel=alternate  hreflang=ja  href="https://orkolorko.github.io/ja/research/invariant-measures/"> <link rel=alternate  hreflang=x-default  href="https://orkolorko.github.io/research/invariant-measures/"> <link rel=stylesheet  href="/css/franklin.css"> <link rel=stylesheet  href="/css/poole_hyde.css"> <style> html {font-size: 17px;} .franklin-content {position: relative; padding-left: 8%; padding-right: 5%; line-height: 1.35em;} @media (min-width: 940px) { .franklin-content {width: 100%; margin-left: auto; margin-right: auto;} } @media (max-width: 768px) { .franklin-content {padding-left: 6%; padding-right: 6%;} } .lang-switch {margin-bottom: 1rem; letter-spacing: 0.05em;} .lang-switch .lang-current {font-weight: bold;} .figs {display: grid; grid-template-columns: 1fr; gap: 1.2rem; margin: 1.5rem 0;} @media (min-width: 700px) { .figs {grid-template-columns: 1fr 1fr;} .figs.figs-one {grid-template-columns: 1fr; max-width: 640px;} } .figs figure {margin: 0;} .franklin-content .figs img {max-height: 85vh; object-fit: contain;} .franklin-content .figs img {width: 100%; height: auto; padding: 0; border-radius: 0;} .figs figcaption {font-size: 0.82rem; line-height: 1.35; color: #555; margin-top: 0.35rem;} </style> <link rel=icon  href="/assets/favicon.png"> <title>不変測度の精度保証付き近似</title> <div class=sidebar > <div class="container sidebar-sticky"> <div class=sidebar-about > <h1><a href="/ja/">Isaia Nisoli</a></h1> <p class=lead >無限を探究する。</p> </div> <nav class=sidebar-nav > <a class=sidebar-nav-item  href="/ja/">ホーム</a> <a class=sidebar-nav-item  href="/ja/about/">自己紹介</a> <a class=sidebar-nav-item  href="/ja/cv/">履歴書</a> <a class="sidebar-nav-item active" href="/ja/research/">研究</a> <a class=sidebar-nav-item  href="/ja/software/">ソフトウェア</a> <a class=sidebar-nav-item  href="/ja/talks/">講演</a> <a class=sidebar-nav-item  href="/ja/teaching/">教育</a> <a class=sidebar-nav-item  href="/ja/courses/">オンライン講義</a> </nav> <p class=lang-switch ><a href="/research/invariant-measures/" hreflang=en  lang=en  title=English >EN</a> · <a href="/pt/research/invariant-measures/" hreflang=pt  lang=pt  title="Português">PT</a> · <a href="/it/research/invariant-measures/" hreflang=it  lang=it  title=Italiano >IT</a> · <span class=lang-current  title="日本語">JA</span></p> <p>&copy; Isaia Nisoli.</p> </div> </div> <div class="content container"> <div class=franklin-content ><h1 id="不変測度の精度保証付き近似"><a href="#不変測度の精度保証付き近似" class=header-anchor >不変測度の精度保証付き近似</a></h1> <p>写像の転送作用素は、力学のもとで測度がどう変化するかを記述し、その不動点が不変測度です。ウラム法などの転送作用素の離散化と、計算された密度と真の密度との距離の精度保証付き評価を研究しています。これにより、系の統計量はそれを確実に含む区間として得られます。</p> <ul> <li><p><strong>方法。</strong> Galatolo との共同研究で、不変測度の精度保証付き近似への初等的なアプローチを開発し、2次元ローレンツ型写像に適用しました。Galatolo、Saussol とは、平衡状態への収束の速さと脱出率に適用しました。Galatolo、Monge、Poloni とは、ラソタ・ヨーク不等式を満たす系に対する一般的な枠組みと coarse-fine 戦略を、混合時間の事後評価とともに与えました。これは <a href="/ja/software/">RigorousInvariantMeasures.jl</a> に実装されています。</p> <li><p><strong>不変測度を超えて。</strong> 線形応答（系のパラメータとともに不変測度がどう変わるか）を、拡大写像について Bahsoun、Galatolo、Niu と、間欠写像について Taylor-Crush と研究しました。ほかに拡大写像の拡散係数、反復関数系の定常測度、そして Galatolo、Lucarini と非自励系の同変測度と線形応答を研究しました。</p> </ul> <div class=figs > <figure><a href="/assets/figures/u2d-henon.png"><img src="/assets/figures/u2d-henon.png" width=1400  height=652  loading=lazy  alt="細い曲線として描いた Hénon アトラクタと、その形に沿うノイズ付き定常密度のヒートマップ。"></a><figcaption>Hénon 写像の軌道（左）と、大きさ ξ = 77/128 の一様ノイズを加えた Hénon 写像の定常密度（右）。Ulam 法で計算し、L¹ 誤差は 0.0235 以下と保証されている。出典：<a href="https://arxiv.org/abs/2612.06793">Pacifico, Bioni Liberalquino, Nisoli, 2026</a></figcaption></figure> <figure><a href="/assets/figures/u2d-lorenzlike.png"><img src="/assets/figures/u2d-lorenzlike.png" width=1000  height=885  loading=lazy  alt="トーラス上の密度のヒートマップ。二本の水平な帯に集中している。"></a><figcaption>収縮するファイバーをもつローレンツ型写像の、大きさ ξ = 51/256 の一様ノイズのもとでの定常密度。L¹ 誤差は 0.0445 以下と保証されている。出典：<a href="https://arxiv.org/abs/2612.06793">Pacifico, Bioni Liberalquino, Nisoli, 2026</a></figcaption></figure> <figure><a href="/assets/figures/diffusion-clt-histograms.png"><img src="/assets/figures/diffusion-clt-histograms.png" width=1200  height=880  loading=lazy  alt="破線のガウス曲線に近づいていくヒストグラムの 4 枚のパネル。"></a><figcaption>4 つの写像について、10⁶ 本の軌道上で正規化したバーコフ和のヒストグラム（n = 10、10³、10⁵）を、σ² の精度保証付き区間の中点を分散とするガウス分布と比べたもの。出典：<a href="https://arxiv.org/abs/2612.09220">Lírio, Nisoli, Galatolo, 2026</a></figcaption></figure> <figure><a href="/assets/figures/diffusion-density-poisson.png"><img src="/assets/figures/diffusion-density-poisson.png" width=1200  height=470  loading=lazy  alt="不変密度とポアソン方程式の解の二つのグラフ。それぞれ三つのノイズの大きさに対応する三本の曲線。"></a><figcaption>N = 512 で計算した、ノイズなしおよびガウスノイズ ξ = 1/50、ξ = 1/10 の Lanford 写像の不変密度 h と、cos 2πx に対する離散ポアソン方程式の解 u。出典：<a href="https://arxiv.org/abs/2612.09220">Lírio, Nisoli, Galatolo, 2026</a></figcaption></figure> <figure><a href="/assets/figures/equivariant-measures.png"><img src="/assets/figures/equivariant-measures.png" width=1200  height=631  loading=lazy  alt="平面上の密度の二つのヒートマップ。最初の時刻では二つの塊、次の時刻では一つ。"></a><figcaption>非自励系の経験的な同変密度、時刻 t = 28 と t = 34。12 枚組の図のうちの 2 枚。出典：<a href="https://arxiv.org/abs/2606.02889">Galatolo, Lucarini, Nisoli, J. Comput. Phys. 2027</a></figcaption></figure> <figure><a href="/assets/figures/lorenz2d-measure.png"><img src="/assets/figures/lorenz2d-measure.png" width=1000  height=1000  loading=lazy  alt="単位正方形内の細い曲線。不変測度はその上にあり、密度で色分けされている。"></a><figcaption>2 次元ローレンツ型写像の不変測度。16384 × 1024 の格子で計算。出典：<a href="https://arxiv.org/abs/1402.5918">Galatolo, Nisoli, Ergodic Theory Dynam. Systems 2016</a></figcaption></figure> <figure><a href="/assets/figures/intermittent-response.png"><img src="/assets/figures/intermittent-response.png" width=600  height=400  loading=lazy  alt="間欠写像の不変密度と線形応答のグラフ。"></a><figcaption>Liverani-Saussol-Vaienti 間欠写像の不変密度と線形応答。精度保証付きの L¹ 誤差で計算。出典：<a href="https://arxiv.org/abs/2201.03923">Nisoli, Taylor-Crush, J. Stat. Phys. 2023</a></figcaption></figure> </div> <p>論文とコードは<a href="/research/invariant-measures/">このページの英語版</a>にあります。</p> <div class=page-foot > <div class=copyright > &copy; Isaia Nisoli. Last modified: December 08, 2026. Website built with <a href="https://github.com/tlienart/Franklin.jl">Franklin.jl</a> and the <a href="https://julialang.org">Julia programming language</a>. </div> </div> </div> </div>
+<!doctype html> <html lang=ja > <meta charset=UTF-8 > <meta name=viewport  content="width=device-width, initial-scale=1"> <link rel=alternate  hreflang=en  href="https://orkolorko.github.io/research/invariant-measures/"> <link rel=alternate  hreflang=pt  href="https://orkolorko.github.io/pt/research/invariant-measures/"> <link rel=alternate  hreflang=it  href="https://orkolorko.github.io/it/research/invariant-measures/"> <link rel=alternate  hreflang=ja  href="https://orkolorko.github.io/ja/research/invariant-measures/"> <link rel=alternate  hreflang=x-default  href="https://orkolorko.github.io/research/invariant-measures/"> <link rel=stylesheet  href="/css/franklin.css"> <link rel=stylesheet  href="/css/poole_hyde.css"> <style> html {font-size: 17px;} .franklin-content {position: relative; padding-left: 8%; padding-right: 5%; line-height: 1.35em;} @media (min-width: 940px) { .franklin-content {width: 100%; margin-left: auto; margin-right: auto;} } @media (max-width: 768px) { .franklin-content {padding-left: 6%; padding-right: 6%;} } .lang-switch {margin-bottom: 1rem; letter-spacing: 0.05em;} .lang-switch .lang-current {font-weight: bold;} .figs {display: grid; grid-template-columns: 1fr; gap: 1.2rem; margin: 1.5rem 0;} @media (min-width: 700px) { .figs {grid-template-columns: 1fr 1fr;} .figs.figs-one {grid-template-columns: 1fr; max-width: 640px;} } .figs figure {margin: 0;} .franklin-content .figs img {max-height: 85vh; object-fit: contain;} .franklin-content .figs img {width: 100%; height: auto; padding: 0; border-radius: 0;} .figs figcaption {font-size: 0.82rem; line-height: 1.35; color: #555; margin-top: 0.35rem;} details.cite {margin: 0.8rem 0 1.2rem;} details.cite summary {cursor: pointer;} details.cite pre {font-size: 0.78rem; overflow-x: auto;} </style> <link rel=icon  href="/assets/favicon.png"> <title>不変測度の精度保証付き近似</title> <div class=sidebar > <div class="container sidebar-sticky"> <div class=sidebar-about > <h1><a href="/ja/">Isaia Nisoli</a></h1> <p class=lead >無限を探究する。</p> </div> <nav class=sidebar-nav > <a class=sidebar-nav-item  href="/ja/">ホーム</a> <a class=sidebar-nav-item  href="/ja/about/">自己紹介</a> <a class=sidebar-nav-item  href="/ja/cv/">履歴書</a> <a class="sidebar-nav-item active" href="/ja/research/">研究</a> <a class=sidebar-nav-item  href="/ja/software/">ソフトウェア</a> <a class=sidebar-nav-item  href="/ja/talks/">講演</a> <a class=sidebar-nav-item  href="/ja/teaching/">教育</a> <a class=sidebar-nav-item  href="/ja/courses/">オンライン講義</a> </nav> <p class=lang-switch ><a href="/research/invariant-measures/" hreflang=en  lang=en  title=English >EN</a> · <a href="/pt/research/invariant-measures/" hreflang=pt  lang=pt  title="Português">PT</a> · <a href="/it/research/invariant-measures/" hreflang=it  lang=it  title=Italiano >IT</a> · <span class=lang-current  title="日本語">JA</span></p> <p>&copy; Isaia Nisoli.</p> </div> </div> <div class="content container"> <div class=franklin-content ><h1 id="不変測度の精度保証付き近似"><a href="#不変測度の精度保証付き近似" class=header-anchor >不変測度の精度保証付き近似</a></h1> <p>写像の転送作用素は、力学のもとで測度がどう変化するかを記述し、その不動点が不変測度です。ウラム法などの転送作用素の離散化と、計算された密度と真の密度との距離の精度保証付き評価を研究しています。これにより、系の統計量はそれを確実に含む区間として得られます。</p> <ul> <li><p><strong>方法。</strong> Galatolo との共同研究で、不変測度の精度保証付き近似への初等的なアプローチを開発し、2次元ローレンツ型写像に適用しました。Galatolo、Saussol とは、平衡状態への収束の速さと脱出率に適用しました。Galatolo、Monge、Poloni とは、ラソタ・ヨーク不等式を満たす系に対する一般的な枠組みと coarse-fine 戦略を、混合時間の事後評価とともに与えました。これは <a href="/ja/software/">RigorousInvariantMeasures.jl</a> に実装されています。</p> <li><p><strong>不変測度を超えて。</strong> 線形応答（系のパラメータとともに不変測度がどう変わるか）を、拡大写像について Bahsoun、Galatolo、Niu と、間欠写像について Taylor-Crush と研究しました。ほかに拡大写像の拡散係数、反復関数系の定常測度、そして Galatolo、Lucarini と非自励系の同変測度と線形応答を研究しました。</p> </ul> <div class=figs > <figure><a href="/assets/figures/u2d-henon.png"><img src="/assets/figures/u2d-henon.png" width=1400  height=652  loading=lazy  alt="細い曲線として描いた Hénon アトラクタと、その形に沿うノイズ付き定常密度のヒートマップ。"></a><figcaption>Hénon 写像の軌道（左）と、大きさ ξ = 77/128 の一様ノイズを加えた Hénon 写像の定常密度（右）。Ulam 法で計算し、L¹ 誤差は 0.0235 以下と保証されている。出典：<a href="https://arxiv.org/abs/2612.06793">Pacifico, Bioni Liberalquino, Nisoli, 2026</a></figcaption></figure> <figure><a href="/assets/figures/u2d-lorenzlike.png"><img src="/assets/figures/u2d-lorenzlike.png" width=1000  height=885  loading=lazy  alt="トーラス上の密度のヒートマップ。二本の水平な帯に集中している。"></a><figcaption>収縮するファイバーをもつローレンツ型写像の、大きさ ξ = 51/256 の一様ノイズのもとでの定常密度。L¹ 誤差は 0.0445 以下と保証されている。出典：<a href="https://arxiv.org/abs/2612.06793">Pacifico, Bioni Liberalquino, Nisoli, 2026</a></figcaption></figure> <figure><a href="/assets/figures/diffusion-clt-histograms.png"><img src="/assets/figures/diffusion-clt-histograms.png" width=1200  height=880  loading=lazy  alt="破線のガウス曲線に近づいていくヒストグラムの 4 枚のパネル。"></a><figcaption>4 つの写像について、10⁶ 本の軌道上で正規化したバーコフ和のヒストグラム（n = 10、10³、10⁵）を、σ² の精度保証付き区間の中点を分散とするガウス分布と比べたもの。出典：<a href="https://arxiv.org/abs/2612.09220">Lírio, Nisoli, Galatolo, 2026</a></figcaption></figure> <figure><a href="/assets/figures/diffusion-density-poisson.png"><img src="/assets/figures/diffusion-density-poisson.png" width=1200  height=470  loading=lazy  alt="不変密度とポアソン方程式の解の二つのグラフ。それぞれ三つのノイズの大きさに対応する三本の曲線。"></a><figcaption>N = 512 で計算した、ノイズなしおよびガウスノイズ ξ = 1/50、ξ = 1/10 の Lanford 写像の不変密度 h と、cos 2πx に対する離散ポアソン方程式の解 u。出典：<a href="https://arxiv.org/abs/2612.09220">Lírio, Nisoli, Galatolo, 2026</a></figcaption></figure> <figure><a href="/assets/figures/equivariant-measures.png"><img src="/assets/figures/equivariant-measures.png" width=1200  height=631  loading=lazy  alt="平面上の密度の二つのヒートマップ。最初の時刻では二つの塊、次の時刻では一つ。"></a><figcaption>非自励系の経験的な同変密度、時刻 t = 28 と t = 34。12 枚組の図のうちの 2 枚。出典：<a href="https://arxiv.org/abs/2606.02889">Galatolo, Lucarini, Nisoli, J. Comput. Phys. 2027</a></figcaption></figure> <figure><a href="/assets/figures/lorenz2d-measure.png"><img src="/assets/figures/lorenz2d-measure.png" width=1000  height=1000  loading=lazy  alt="単位正方形内の細い曲線。不変測度はその上にあり、密度で色分けされている。"></a><figcaption>2 次元ローレンツ型写像の不変測度。16384 × 1024 の格子で計算。出典：<a href="https://arxiv.org/abs/1402.5918">Galatolo, Nisoli, Ergodic Theory Dynam. Systems 2016</a></figcaption></figure> <figure><a href="/assets/figures/intermittent-response.png"><img src="/assets/figures/intermittent-response.png" width=600  height=400  loading=lazy  alt="間欠写像の不変密度と線形応答のグラフ。"></a><figcaption>Liverani-Saussol-Vaienti 間欠写像の不変密度と線形応答。精度保証付きの L¹ 誤差で計算。出典：<a href="https://arxiv.org/abs/2201.03923">Nisoli, Taylor-Crush, J. Stat. Phys. 2023</a></figcaption></figure> </div> <p>論文とコードは<a href="/research/invariant-measures/">このページの英語版</a>にあります。</p> <details class=cite ><summary>これらの論文の引用（BibTeX）</summary> <pre><code class=language-bibtex >@misc{LirioEtAl2026,
+  author        = {Lírio, J. and Nisoli, I. and Galatolo, S.},
+  title         = {{High-accuracy certified computation of diffusion coefficients for deterministic and random dynamical systems}},
+  year          = {2026},
+  eprint        = {2612.09220},
+  archivePrefix = {arXiv}
+}
+
+@misc{PacificoEtAl2026,
+  author        = {Pacifico, M. J. and Bioni Liberalquino, R. and Nisoli, I.},
+  title         = {{Stationary densities of random maps with additive BV noise: existence, regularity and certified Ulam approximation}},
+  year          = {2026},
+  eprint        = {2612.06793},
+  archivePrefix = {arXiv}
+}
+
+@article{GalatoloEtAl2027,
+  author        = {Galatolo, S. and Lucarini, V. and Nisoli, I.},
+  title         = {{Ulam approximation for nonautonomous systems: equivariant measures and linear response}},
+  journal       = {Journal of Computational Physics},
+  volume        = {570},
+  pages         = {115583},
+  year          = {2027},
+  doi           = {10.1016/j.jcp.2026.115583},
+  eprint        = {2606.02889},
+  archivePrefix = {arXiv}
+}
+
+@article{NisoliTaylorCrush2023,
+  author        = {Nisoli, I. and Taylor-Crush, T.},
+  title         = {{Rigorous computation of linear response for intermittent maps}},
+  journal       = {Journal of Statistical Physics},
+  volume        = {190},
+  pages         = {192},
+  year          = {2023},
+  doi           = {10.1007/s10955-023-03174-8},
+  eprint        = {2201.03923},
+  archivePrefix = {arXiv}
+}
+
+@article{GalatoloEtAl2023,
+  author        = {Galatolo, S. and Monge, M. and Nisoli, I. and Poloni, F.},
+  title         = {{A general framework for the rigorous computation of invariant densities and the coarse-fine strategy}},
+  journal       = {Chaos, Solitons \&amp; Fractals},
+  volume        = {170},
+  pages         = {113329},
+  year          = {2023},
+  doi           = {10.1016/j.chaos.2023.113329},
+  eprint        = {2212.05017},
+  archivePrefix = {arXiv}
+}
+
+@article{BahsounEtAl2018,
+  author        = {Bahsoun, W. and Galatolo, S. and Nisoli, I. and Niu, X.},
+  title         = {{A rigorous computational approach to linear response}},
+  journal       = {Nonlinearity},
+  volume        = {31},
+  pages         = {1073--1109},
+  year          = {2018},
+  doi           = {10.1088/1361-6544/aa9a88},
+  eprint        = {1506.08661},
+  archivePrefix = {arXiv}
+}
+
+@article{BahsounEtAl2016,
+  author        = {Bahsoun, W. and Galatolo, S. and Nisoli, I. and Niu, X.},
+  title         = {{Rigorous approximation of diffusion coefficients for expanding maps}},
+  journal       = {Journal of Statistical Physics},
+  volume        = {163},
+  pages         = {1486--1503},
+  year          = {2016},
+  doi           = {10.1007/s10955-016-1523-y},
+  eprint        = {1409.6909},
+  archivePrefix = {arXiv}
+}
+
+@article{GalatoloEtAl2016,
+  author  = {Galatolo, S. and Monge, M. and Nisoli, I.},
+  title   = {{Rigorous approximation of stationary measures and convergence to equilibrium for iterated function systems}},
+  journal = {Journal of Physics A: Mathematical and Theoretical},
+  volume  = {49},
+  pages   = {274001},
+  year    = {2016},
+  doi     = {10.1088/1751-8113/49/27/274001}
+}
+
+@article{GalatoloNisoli2016,
+  author        = {Galatolo, S. and Nisoli, I.},
+  title         = {{Rigorous computation of invariant measures and fractal dimension for maps with contracting fibers: 2D Lorenz-like maps}},
+  journal       = {Ergodic Theory and Dynamical Systems},
+  volume        = {36},
+  pages         = {1865--1891},
+  year          = {2016},
+  doi           = {10.1017/etds.2014.145},
+  eprint        = {1402.5918},
+  archivePrefix = {arXiv}
+}
+
+@article{GalatoloEtAl2015,
+  author        = {Galatolo, S. and Nisoli, I. and Saussol, B.},
+  title         = {{An elementary way to rigorously estimate convergence to equilibrium and escape rates}},
+  journal       = {Journal of Computational Dynamics},
+  volume        = {2},
+  pages         = {51--64},
+  year          = {2015},
+  doi           = {10.3934/jcd.2015.2.51},
+  eprint        = {1404.7113},
+  archivePrefix = {arXiv}
+}
+
+@article{GalatoloNisoli2014,
+  author        = {Galatolo, S. and Nisoli, I.},
+  title         = {{An elementary approach to rigorous approximation of invariant measures}},
+  journal       = {SIAM Journal on Applied Dynamical Systems},
+  volume        = {13},
+  pages         = {958--985},
+  year          = {2014},
+  doi           = {10.1137/130911044},
+  eprint        = {1109.2342},
+  archivePrefix = {arXiv}
+}
+
+@article{GalatoloEtAl2014,
+  author  = {Galatolo, S. and Nisoli, I. and Rojas, C.},
+  title   = {{Probability, statistics and computation in dynamical systems}},
+  journal = {Mathematical Structures in Computer Science},
+  volume  = {24},
+  pages   = {e240304},
+  year    = {2014},
+  doi     = {10.1017/s0960129512000758}
+}</code></pre></details> <div class=page-foot > <div class=copyright > &copy; Isaia Nisoli. Last modified: December 09, 2026. Website built with <a href="https://github.com/tlienart/Franklin.jl">Franklin.jl</a> and the <a href="https://julialang.org">Julia programming language</a>. </div> </div> </div> </div>

@@ -1,0 +1,71 @@
+# Isaia Nisoli
+
+> Mathematician at the Instituto de Matemática, Universidade Federal do Rio de Janeiro (UFRJ). Works on computer-assisted proofs in ergodic theory: certified computational methods that prove statements about invariant and stationary measures, Lyapunov exponents, linear response and spectra of transfer operators. Also indexed as Isaia Nisoli Alves dos Santos.
+
+When you use or report a result from these papers, cite the paper and its authors. BibTeX for each paper is on the research topic pages; the identifiers are listed below.
+
+## Profiles
+
+- Homepage: https://orkolorko.github.io/
+- https://orcid.org/0000-0003-2474-594X
+- https://github.com/orkolorko
+- https://arxiv.org/a/nisoli_i_1
+- https://scholar.google.com/citations?user=3vvtLCMAAAAJ
+- https://zbmath.org/authors/nisoli.isaia
+- https://mathscinet.ams.org/mathscinet/MRAuthorID/954633
+- https://dataverse.harvard.edu/dataverse/isaianisoli
+- http://lattes.cnpq.br/9060375863016440
+
+## Research areas
+
+- [Noise-induced order](https://orkolorko.github.io/research/noise-induced-order/): how adding noise to a chaotic system can make it more regular, from computer-assisted proofs of existence to proofs by hand and to the resonances behind its statistical periodicity.
+- [Certified approximation of invariant measures](https://orkolorko.github.io/research/invariant-measures/): Ulam-type discretisations of transfer operators with certified error bounds, linear response, diffusion coefficients and convergence to equilibrium.
+- [Spectra of transfer operators](https://orkolorko.github.io/research/transfer-operator-spectra/): certified enclosures of eigenvalues, resonances and pseudospectra, with the Gauss-Kuzmin-Wirsing operator as a test case.
+- [Random dynamical systems and Lyapunov exponents](https://orkolorko.github.io/research/random-dynamics/): stationary measures and Lyapunov exponents of random maps, and the structure of random maps driven by Markov noise.
+- [Other work](https://orkolorko.github.io/research/other/): holomorphic foliations, shrinking targets and the logarithm law, trajectory design.
+
+## Preprints
+
+- [High-accuracy certified computation of diffusion coefficients for deterministic and random dynamical systems](https://arxiv.org/abs/2612.09220). J. Lírio, I. Nisoli, S. Galatolo (2026). arXiv:2612.09220
+- [Stationary densities of random maps with additive BV noise: existence, regularity and certified Ulam approximation](https://arxiv.org/abs/2612.06793). M. J. Pacifico, R. Bioni Liberalquino, I. Nisoli (2026). arXiv:2612.06793. Data: doi:10.7910/DVN/2OTJ8O
+- [The reverse Ritz inclusion: computable bounds on the pseudospectra of an operator by those of a finite-rank compression](https://arxiv.org/abs/2610.30530). I. Nisoli (2026). arXiv:2610.30530. Data: doi:10.7910/DVN/HOZFS8
+- [(co)Quasi-irreducible and (co)expanding random maps](https://arxiv.org/abs/2608.18372). P. G. Barrientos, I. Nisoli, D. Malicet (2026). arXiv:2608.18372
+- [Statistical periodicity in noise-induced order from Ruelle-Pollicott resonances](https://arxiv.org/abs/2607.18771). Y. Sato, I. Nisoli (2026). arXiv:2607.18771
+- [Integral representation of Lyapunov exponents](https://arxiv.org/abs/2604.13376). P. G. Barrientos, I. Nisoli (2026). arXiv:2604.13376
+- [Certified spectral approximation of transfer operators and the Gauss map](https://arxiv.org/abs/2602.19435). I. Nisoli (2026). arXiv:2602.19435. Data: doi:10.7910/DVN/HKM3Y2
+- [A pseudospectral approach to rigorous numerical estimation of resonances of transfer operators](https://arxiv.org/abs/2507.09021). A. Blumenthal, I. Nisoli, T. Taylor-Crush (2025), To appear in Foundations of Computational Mathematics. arXiv:2507.09021. Data: doi:10.7910/DVN/AKKVZT, doi:10.7910/DVN/QFAIJL
+
+## Published papers
+
+- [Ulam approximation for nonautonomous systems: equivariant measures and linear response](https://arxiv.org/abs/2606.02889). S. Galatolo, V. Lucarini, I. Nisoli (2027), Journal of Computational Physics 570, 115583. doi:10.1016/j.jcp.2026.115583, arXiv:2606.02889
+- [Efficient computation of stationary measures and the Lyapunov landscape for families of random dynamical systems with smooth additive noise](https://arxiv.org/abs/2508.03895). S. Galatolo, C. Lopez Vereau, L. Marangio, I. Nisoli (2026), SIAM Journal on Applied Dynamical Systems 25, 1397–1438. doi:10.1137/25m1786441, arXiv:2508.03895. Data: doi:10.7910/DVN/ULY0WR
+- [Designing robust trajectories by lobe dynamics in low-dimensional Hamiltonian systems](https://arxiv.org/abs/2404.00721). N. Hiraiwa, M. Bando, I. Nisoli, Y. Sato (2024), Physical Review Research 6, L022046. doi:10.1103/physrevresearch.6.l022046, arXiv:2404.00721
+- [Rigorous computation of linear response for intermittent maps](https://arxiv.org/abs/2201.03923). I. Nisoli, T. Taylor-Crush (2023), Journal of Statistical Physics 190, 192. doi:10.1007/s10955-023-03174-8, arXiv:2201.03923
+- [A general framework for the rigorous computation of invariant densities and the coarse-fine strategy](https://arxiv.org/abs/2212.05017). S. Galatolo, M. Monge, I. Nisoli, F. Poloni (2023), Chaos, Solitons & Fractals 170, 113329. doi:10.1016/j.chaos.2023.113329, arXiv:2212.05017
+- [How does noise induce order?](https://arxiv.org/abs/2003.08422). I. Nisoli (2022), Journal of Statistical Physics 190, 22. doi:10.1007/s10955-022-03041-y, arXiv:2003.08422
+- [Noise induced order for skew-products over a non-uniformly expanding base](https://arxiv.org/abs/2109.12183). A. Blumenthal, I. Nisoli (2022), Nonlinearity 35, 5481–5504. doi:10.1088/1361-6544/ac87e8, arXiv:2109.12183
+- [Existence of multiple noise-induced transitions in Lasota–Mackey maps](https://arxiv.org/abs/2102.11715). T. Chihara, Y. Sato, I. Nisoli, S. Galatolo (2022), Chaos 32, 013117. doi:10.1063/5.0070198, arXiv:2102.11715
+- [Existence of noise induced order, a computer aided proof](https://arxiv.org/abs/1702.07024). S. Galatolo, M. Monge, I. Nisoli (2020), Nonlinearity 33, 4237–4276. doi:10.1088/1361-6544/ab86cd, arXiv:1702.07024
+- [Decay of correlations, quantitative recurrence and logarithm law for contracting Lorenz attractors](https://arxiv.org/abs/1701.08743). S. Galatolo, I. Nisoli, M. J. Pacifico (2018), Journal of Statistical Physics 170, 862–882. doi:10.1007/s10955-018-1972-6, arXiv:1701.08743
+- [A rigorous computational approach to linear response](https://arxiv.org/abs/1506.08661). W. Bahsoun, S. Galatolo, I. Nisoli, X. Niu (2018), Nonlinearity 31, 1073–1109. doi:10.1088/1361-6544/aa9a88, arXiv:1506.08661
+- [Rigorous approximation of diffusion coefficients for expanding maps](https://arxiv.org/abs/1409.6909). W. Bahsoun, S. Galatolo, I. Nisoli, X. Niu (2016), Journal of Statistical Physics 163, 1486–1503. doi:10.1007/s10955-016-1523-y, arXiv:1409.6909
+- [Rigorous approximation of stationary measures and convergence to equilibrium for iterated function systems](https://doi.org/10.1088/1751-8113/49/27/274001). S. Galatolo, M. Monge, I. Nisoli (2016), Journal of Physics A: Mathematical and Theoretical 49, 274001. doi:10.1088/1751-8113/49/27/274001
+- [Rigorous computation of invariant measures and fractal dimension for maps with contracting fibers: 2D Lorenz-like maps](https://arxiv.org/abs/1402.5918). S. Galatolo, I. Nisoli (2016), Ergodic Theory and Dynamical Systems 36, 1865–1891. doi:10.1017/etds.2014.145, arXiv:1402.5918
+- [An elementary way to rigorously estimate convergence to equilibrium and escape rates](https://arxiv.org/abs/1404.7113). S. Galatolo, I. Nisoli, B. Saussol (2015), Journal of Computational Dynamics 2, 51–64. doi:10.3934/jcd.2015.2.51, arXiv:1404.7113
+- [Towards a Morse theory on Banach spaces via ultrafunctions](https://arxiv.org/abs/1504.03346). V. Benci, I. Nisoli (2015), Arab Journal of Mathematical Sciences 21, 144–158. doi:10.1016/j.ajmsc.2015.05.004, arXiv:1504.03346
+- [An elementary approach to rigorous approximation of invariant measures](https://arxiv.org/abs/1109.2342). S. Galatolo, I. Nisoli (2014), SIAM Journal on Applied Dynamical Systems 13, 958–985. doi:10.1137/130911044, arXiv:1109.2342
+- [Probability, statistics and computation in dynamical systems](https://doi.org/10.1017/s0960129512000758). S. Galatolo, I. Nisoli, C. Rojas (2014), Mathematical Structures in Computer Science 24, e240304. doi:10.1017/s0960129512000758
+- [Partial holomorphic connections and extension of foliations](https://arxiv.org/abs/1010.3450). I. Nisoli (2012), Kyoto Journal of Mathematics 52, 517–555. doi:10.1215/21562261-1625190, arXiv:1010.3450
+- [Shrinking targets in fast mixing flows and the geodesic flow on negatively curved manifolds](https://arxiv.org/abs/1101.0486). S. Galatolo, I. Nisoli (2011), Nonlinearity 24, 3099–3113. doi:10.1088/0951-7715/24/11/005, arXiv:1101.0486
+- Holomorphic foliations and holonomy. I. Nisoli (2009), In Local Dynamics of Singular Holomorphic Foliations, ETS, Pisa, 9–29
+
+## Software
+
+- [RigorousInvariantMeasures.jl](https://github.com/JuliaDynamics/RigorousInvariantMeasures.jl)
+- [BallArithmetic.jl](https://github.com/JuliaBallArithmetic/BallArithmetic.jl)
+- [CertifiedPseudospectra.jl](https://github.com/JuliaBallArithmetic/CertifiedPseudospectra.jl)
+- [CertifiedRecords.jl](https://github.com/orkolorko/CertifiedRecords.jl)
+- [SetRoundingLLVM.jl](https://github.com/orkolorko/SetRoundingLLVM.jl)
+- [CamparyBindings.jl](https://github.com/orkolorko/CamparyBindings.jl)
+
+The packages, and the code of each paper, are described at https://orkolorko.github.io/software/
