@@ -13,3 +13,5 @@ Adicionar ruído a um sistema caótico pode torná-lo mais regular: o expoente d
 {{figures bz-lyapunov nio-phase-diagram nio-lyapunov-resonances lasota-mackey}}
 
 Os artigos e o código estão na [versão em inglês desta página](/research/noise-induced-order/).
+
+{{howtocite}}

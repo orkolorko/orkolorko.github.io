@@ -10,3 +10,5 @@ O operador de transferência de uma aplicação descreve como as medidas evoluem
 {{figures u2d-henon u2d-lorenzlike diffusion-clt diffusion-poisson equivariant-measures lorenz2d intermittent}}
 
 Os artigos e o código estão na [versão em inglês desta página](/research/invariant-measures/).
+
+{{howtocite}}

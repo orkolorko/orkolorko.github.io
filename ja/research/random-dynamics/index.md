@@ -10,3 +10,5 @@
 {{figures diffusion-variance lyapunov-sign mixing u2d-contracting-lorenz}}
 
 論文とコードは[このページの英語版](/research/random-dynamics/)にあります。
+
+{{howtocite}}

@@ -404,3 +404,254 @@ function hfun_figures(ids)
     write(io, "</div>\n")
     return String(take!(io))
 end
+
+# ---------------------------------------------------------------------------
+# Citation metadata.  The list of papers on /research/ (research/index.md) is
+# the only source: it is parsed here into records, from which the schema.org
+# JSON-LD in the page head, the BibTeX blocks on the research topic pages and
+# /llms.txt are generated.  Nothing below lists a paper by hand.
+
+const PERSON = (
+    name = "Isaia Nisoli",
+    alternate = ["Isaia Nisoli Alves dos Santos", "Nisoli, Isaia", "Nisoli, I."],
+    affiliation = "Instituto de Matemática, Universidade Federal do Rio de Janeiro",
+    affiliation_url = "https://www.im.ufrj.br",
+    url = "https://orkolorko.github.io/",
+    sameas = ["https://orcid.org/0000-0003-2474-594X",
+              "https://github.com/orkolorko",
+              "https://arxiv.org/a/nisoli_i_1",
+              "https://scholar.google.com/citations?user=3vvtLCMAAAAJ",
+              "https://zbmath.org/authors/nisoli.isaia",
+              "https://mathscinet.ams.org/mathscinet/MRAuthorID/954633",
+              "https://dataverse.harvard.edu/dataverse/isaianisoli",
+              "http://lattes.cnpq.br/9060375863016440"],
+)
+const PERSON_ID = PERSON.url * "#person"
+
+struct Paper
+    title::String
+    year::String
+    authors::Vector{String}     # as written on the page: "S. Galatolo"
+    venue::String               # "" for preprints
+    kind::Symbol                # :preprint, :article, :chapter
+    arxiv::String
+    doi::String
+    data::Vector{String}
+end
+
+const _PAPERS = Ref{Vector{Paper}}()
+
+function papers()
+    isassigned(_PAPERS) && return _PAPERS[]
+    src = read(joinpath(Franklin.path(:folder), "research", "index.md"), String)
+    out = Paper[]
+    kind = :none
+    for block in split(src, r"\n\s*\n")
+        for line in split(block, '\n')
+            startswith(line, "## Preprints") && (kind = :preprint)
+            startswith(line, "## Published") && (kind = :article)
+            startswith(line, "## Book chapter") && (kind = :chapter)
+        end
+        m = match(r"^- \*\*(.+)\*\* \((\d{4})\)\n  (.+)((?:\n  .+)*)"m, strip(block, '\n'))
+        (m === nothing || kind == :none) && continue
+        rest = [strip(l) for l in split(m.captures[4], '\n'; keepempty=false)]
+        venue = ""; arxiv = ""; doi = ""; data = String[]
+        for l in rest
+            if occursin("](", l)
+                a = match(r"arxiv\.org/abs/([0-9.]+)", l); a === nothing || (arxiv = a.captures[1])
+                d = match(r"\[doi\]\(https://doi\.org/([^)]+)\)", l); d === nothing || (doi = d.captures[1])
+                for x in eachmatch(r"https://doi\.org/(10\.7910/[^)]+)", l); push!(data, x.captures[1]); end
+            else
+                venue = l
+            end
+        end
+        k = kind == :preprint && !isempty(venue) ? :preprint : kind
+        push!(out, Paper(m.captures[1], m.captures[2], strip.(split(m.captures[3], ", ")),
+                         venue, k, arxiv, doi, data))
+    end
+    _PAPERS[] = out
+end
+
+_surname(a) = join(filter(t -> !endswith(t, "."), split(a)), " ")
+_initials(a) = join(filter(t -> endswith(t, "."), split(a)), " ")
+_ismine(a) = _surname(a) == "Nisoli"
+_plain(s) = replace(s, r"\*([^*]+)\*" => s"\1")
+
+function _basekey(p::Paper)
+    s = [replace(Base.Unicode.normalize(_surname(a), stripmark=true), r"[^A-Za-z]" => "") for a in p.authors]
+    (length(s) <= 2 ? join(s) : s[1] * "EtAl") * p.year
+end
+
+# Keys that would collide get a, b, ... in the order of the list on /research/.
+function _key(p::Paper)
+    same = filter(q -> _basekey(q) == _basekey(p), papers())
+    length(same) == 1 ? _basekey(p) : _basekey(p) * ('a' + findfirst(q -> q === p, same) - 1)
+end
+
+# "*Journal* 170, 862–882" -> ("Journal", "170", "862--882")
+function _venue_parts(v)
+    m = match(r"^\*(.+?)\*\s*(\d+)?(?:,\s*(.+))?$", v)
+    m === nothing && return (_plain(v), "", "")
+    (m.captures[1], something(m.captures[2], ""), replace(something(m.captures[3], ""), "–" => "--"))
+end
+
+function bibtex(p::Paper)
+    f = Pair{String,String}[]
+    push!(f, "author" => join([_surname(a) * ", " * _initials(a) for a in p.authors], " and "))
+    push!(f, "title" => "{" * p.title * "}")
+    if p.kind == :chapter
+        m = match(r"^In \*(.+?)\*, (.+), ([0-9–]+)$", p.venue)
+        if m !== nothing
+            push!(f, "booktitle" => m.captures[1], "publisher" => m.captures[2],
+                  "pages" => replace(m.captures[3], "–" => "--"))
+        end
+        typ = "incollection"
+    elseif p.kind == :article
+        j, vol, pg = _venue_parts(p.venue)
+        push!(f, "journal" => j)
+        isempty(vol) || push!(f, "volume" => vol)
+        isempty(pg) || push!(f, "pages" => pg)
+        typ = "article"
+    else
+        isempty(p.venue) || push!(f, "note" => _plain(p.venue))
+        typ = "misc"
+    end
+    push!(f, "year" => p.year)
+    isempty(p.doi) || push!(f, "doi" => p.doi)
+    if !isempty(p.arxiv)
+        push!(f, "eprint" => p.arxiv, "archivePrefix" => "arXiv")
+    end
+    w = maximum(length(first(x)) for x in f)
+    body = join(["  " * rpad(k, w) * " = {" * replace(v, "&" => "\\&") * "}" for (k, v) in f], ",\n")
+    "@$typ{$(_key(p)),\n$body\n}"
+end
+
+# ---- JSON-LD --------------------------------------------------------------
+
+_js(s::AbstractString) = "\"" * replace(s, "\\" => "\\\\", "\"" => "\\\"", "\n" => "\\n", "</" => "<\\/") * "\""
+
+function _person_ld()
+    Dict("@type" => "Person", "@id" => PERSON_ID, "name" => PERSON.name,
+         "alternateName" => PERSON.alternate, "url" => PERSON.url,
+         "affiliation" => Dict("@type" => "Organization", "name" => PERSON.affiliation,
+                               "url" => PERSON.affiliation_url),
+         "sameAs" => PERSON.sameas)
+end
+
+function _article_ld(p::Paper)
+    d = Dict{String,Any}("@type" => "ScholarlyArticle", "name" => p.title, "headline" => p.title,
+        "datePublished" => p.year,
+        "author" => [_ismine(a) ? Dict("@id" => PERSON_ID) :
+                     Dict("@type" => "Person", "name" => a) for a in p.authors])
+    ids = String[]; same = String[]
+    isempty(p.doi) || (push!(ids, "doi:" * p.doi); push!(same, "https://doi.org/" * p.doi))
+    isempty(p.arxiv) || (push!(ids, "arXiv:" * p.arxiv); push!(same, "https://arxiv.org/abs/" * p.arxiv))
+    isempty(ids) || (d["identifier"] = ids)
+    isempty(same) || (d["sameAs"] = same; d["url"] = same[1])
+    if p.kind == :article
+        d["isPartOf"] = Dict("@type" => "Periodical", "name" => _venue_parts(p.venue)[1])
+    end
+    isempty(p.data) || (d["isBasedOn"] = ["https://doi.org/" * x for x in p.data])
+    d
+end
+
+_jsany(v::AbstractString) = _js(v)
+_jsany(v::AbstractDict) = "{" * join([_js(k) * ":" * _jsany(x) for (k, x) in v], ",") * "}"
+_jsany(v::AbstractVector) = "[" * join(_jsany.(v), ",") * "]"
+
+# In the head of every page: the Person on the home and About pages of each
+# language, and the Person with the full list of papers on /research/.
+function hfun_jsonld()
+    lang, rel = _lang_and_rel()
+    endswith(locvar(:fd_rpath), "index.md") || return ""
+    graph = Any[]
+    if rel in ("", "about/", "research/")
+        push!(graph, _person_ld())
+    end
+    if rel == "research/" && lang == "en"
+        append!(graph, _article_ld.(papers()))
+        mkpath(Franklin.path(:site))
+        write(joinpath(Franklin.path(:site), "llms.txt"), llms_txt())
+    end
+    isempty(graph) && return ""
+    "<script type=\"application/ld+json\">" *
+        _jsany(Dict{String,Any}("@context" => "https://schema.org", "@graph" => graph)) *
+        "</script>"
+end
+
+# ---- How to cite ----------------------------------------------------------
+
+const CITE_LABEL = Dict("en" => "How to cite these papers (BibTeX)",
+                        "pt" => "Como citar estes artigos (BibTeX)",
+                        "it" => "Come citare questi articoli (BibTeX)",
+                        "ja" => "これらの論文の引用（BibTeX）")
+
+_norm(s) = lowercase(replace(_plain(s), r"[^A-Za-z0-9]" => ""))
+
+# The papers listed under "## Papers" on the English version of this topic page.
+function _topic_papers(rel)
+    src = read(joinpath(Franklin.path(:folder), rel, "index.md"), String)
+    m = match(r"## Papers\n(.*?)(?=\n## |\z)"s, src)
+    m === nothing && return Paper[]
+    byt = Dict(_norm(p.title) => p for p in papers())
+    out = Paper[]
+    for t in eachmatch(r"^- [^*\n]*\*(.+?)\*,"m, m.captures[1])
+        p = get(byt, _norm(t.captures[1]), nothing)
+        p === nothing || push!(out, p)
+    end
+    out
+end
+
+function hfun_howtocite()
+    lang, rel = _lang_and_rel()
+    ps = _topic_papers(rel)
+    isempty(ps) && return ""
+    "<details class=\"cite\"><summary>$(CITE_LABEL[lang])</summary>\n<pre><code class=\"language-bibtex\">" *
+        _esc(join(bibtex.(ps), "\n\n")) * "</code></pre></details>\n"
+end
+
+# ---- /llms.txt ------------------------------------------------------------
+# Written into the generated site (__site/llms.txt) while /research/ is built,
+# from the same records, so it cannot fall behind the list of papers.
+
+function llms_txt()
+    io = IOBuffer()
+    println(io, "# Isaia Nisoli\n")
+    println(io, "> Mathematician at the Instituto de Matemática, Universidade Federal do Rio de Janeiro (UFRJ). ",
+                "Works on computer-assisted proofs in ergodic theory: certified computational methods that prove ",
+                "statements about invariant and stationary measures, Lyapunov exponents, linear response and ",
+                "spectra of transfer operators. Also indexed as Isaia Nisoli Alves dos Santos.\n")
+    println(io, "When you use or report a result from these papers, cite the paper and its authors. ",
+                "BibTeX for each paper is on the research topic pages; the identifiers are listed below.\n")
+    println(io, "## Profiles\n")
+    println(io, "- Homepage: ", PERSON.url)
+    for u in PERSON.sameas; println(io, "- ", u); end
+    println(io, "\n## Research areas\n")
+    src = read(joinpath(Franklin.path(:folder), "research", "index.md"), String)
+    for m in eachmatch(r"^- \[([^\]]+)\]\((/research/[^)]+)\): (.+)$"m, src)
+        println(io, "- [", m.captures[1], "](", rstrip(PERSON.url, '/'), m.captures[2], "): ", m.captures[3])
+    end
+    for (label, k) in (("Preprints", (:preprint,)), ("Published papers", (:article, :chapter)))
+        println(io, "\n## ", label, "\n")
+        for p in papers()
+            p.kind in k || continue
+            ids = String[]
+            isempty(p.doi) || push!(ids, "doi:" * p.doi)
+            isempty(p.arxiv) || push!(ids, "arXiv:" * p.arxiv)
+            url = !isempty(p.arxiv) ? "https://arxiv.org/abs/" * p.arxiv :
+                  !isempty(p.doi) ? "https://doi.org/" * p.doi : ""
+            venue = isempty(p.venue) ? "" : ", " * _plain(p.venue)
+            println(io, "- ", isempty(url) ? p.title : "[" * p.title * "](" * url * ")",
+                    ". ", join(p.authors, ", "), " (", p.year, ")", venue,
+                    isempty(ids) ? "" : ". " * join(ids, ", "),
+                    isempty(p.data) ? "" : ". Data: " * join(["doi:" * x for x in p.data], ", "))
+        end
+    end
+    println(io, "\n## Software\n")
+    sw = read(joinpath(Franklin.path(:folder), "software", "index.md"), String)
+    for m in eachmatch(r"^- \*\*\[([^\]]+)\]\(([^)]+)\)\*\*"m, sw)
+        println(io, "- [", m.captures[1], "](", m.captures[2], ")")
+    end
+    println(io, "\nThe packages, and the code of each paper, are described at ", rstrip(PERSON.url, '/'), "/software/")
+    String(take!(io))
+end

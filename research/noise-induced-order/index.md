@@ -20,6 +20,8 @@ Adding noise to a chaotic system can make it more regular: the Lyapunov exponent
 - I. Nisoli, *How does noise induce order?*, J. Stat. Phys. 190 (2022), [arXiv:2003.08422](https://arxiv.org/abs/2003.08422).
 - S. Galatolo, M. Monge, I. Nisoli, *Existence of noise induced order, a computer aided proof*, Nonlinearity 33 (2020), [arXiv:1702.07024](https://arxiv.org/abs/1702.07024).
 
+{{howtocite}}
+
 ## Code
 
 - [UnimodalNIO](https://github.com/orkolorko/UnimodalNIO): the numerical experiments of *How does noise induce order?*

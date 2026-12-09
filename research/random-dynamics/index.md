@@ -18,6 +18,8 @@ A map perturbed by noise at each step is a random dynamical system, whose statis
 - S. Galatolo, C. Lopez Vereau, L. Marangio, I. Nisoli, *Efficient computation of stationary measures and the Lyapunov landscape for families of random dynamical systems with smooth additive noise*, SIAM J. Appl. Dyn. Syst. 25 (2026), [arXiv:2508.03895](https://arxiv.org/abs/2508.03895), [data](https://doi.org/10.7910/DVN/ULY0WR).
 - A. Blumenthal, I. Nisoli, *Noise induced order for skew-products over a non-uniformly expanding base*, Nonlinearity 35 (2022), [arXiv:2109.12183](https://arxiv.org/abs/2109.12183).
 
+{{howtocite}}
+
 ## Code
 
 - [NoiseFourier.jl](https://github.com/orkolorko/NoiseFourier.jl): discretisation schemes using Fourier series for random dynamical systems on the torus.

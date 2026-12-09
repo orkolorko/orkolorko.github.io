@@ -11,3 +11,5 @@ Além da medida invariante, o espectro do operador de transferência carrega as 
 {{figures resolvent-map pseudospectrum gkw}}
 
 Os artigos e o código estão na [versão em inglês desta página](/research/transfer-operator-spectra/).
+
+{{howtocite}}

@@ -11,3 +11,5 @@
 {{figures resolvent-map pseudospectrum gkw}}
 
 論文とコードは[このページの英語版](/research/transfer-operator-spectra/)にあります。
+
+{{howtocite}}

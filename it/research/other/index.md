@@ -10,3 +10,5 @@
 {{figures cr3bp lorenz-cusp contracting-lorenz-map}}
 
 Gli articoli sono nella [versione inglese di questa pagina](/research/other/).
+
+{{howtocite}}

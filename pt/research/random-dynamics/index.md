@@ -10,3 +10,5 @@ Uma aplicação perturbada por ruído a cada passo é um sistema dinâmico aleat
 {{figures diffusion-variance lyapunov-sign mixing u2d-contracting-lorenz}}
 
 Os artigos e o código estão na [versão em inglês desta página](/research/random-dynamics/).
+
+{{howtocite}}

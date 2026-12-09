@@ -10,3 +10,5 @@
 {{figures u2d-henon u2d-lorenzlike diffusion-clt diffusion-poisson equivariant-measures lorenz2d intermittent}}
 
 論文とコードは[このページの英語版](/research/invariant-measures/)にあります。
+
+{{howtocite}}

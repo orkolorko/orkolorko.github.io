@@ -10,3 +10,5 @@ Una mappa perturbata dal rumore a ogni passo è un sistema dinamico aleatorio, i
 {{figures diffusion-variance lyapunov-sign mixing u2d-contracting-lorenz}}
 
 Gli articoli e il codice sono nella [versione inglese di questa pagina](/research/random-dynamics/).
+
+{{howtocite}}

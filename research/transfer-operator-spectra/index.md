@@ -16,6 +16,8 @@ Beyond the invariant measure, the spectrum of the transfer operator carries the 
 - I. Nisoli, *Certified spectral approximation of transfer operators and the Gauss map*, [arXiv:2602.19435](https://arxiv.org/abs/2602.19435), [data](https://doi.org/10.7910/DVN/HKM3Y2) (2026).
 - A. Blumenthal, I. Nisoli, T. Taylor-Crush, *A pseudospectral approach to rigorous numerical estimation of resonances of transfer operators*, to appear in Found. Comput. Math., [arXiv:2507.09021](https://arxiv.org/abs/2507.09021), data: [perturbed doubling map](https://doi.org/10.7910/DVN/AKKVZT), [Blaschke product](https://doi.org/10.7910/DVN/QFAIJL) (2025).
 
+{{howtocite}}
+
 ## Code
 
 - [BallArithmetic.jl](https://github.com/JuliaBallArithmetic/BallArithmetic.jl) and [CertifiedPseudospectra.jl](https://github.com/JuliaBallArithmetic/CertifiedPseudospectra.jl), see the [software](/software/) page.

@@ -10,3 +10,5 @@
 {{figures cr3bp lorenz-cusp contracting-lorenz-map}}
 
 論文は[このページの英語版](/research/other/)にあります。
+
+{{howtocite}}

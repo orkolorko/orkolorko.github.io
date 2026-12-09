@@ -156,4 +156,5 @@ The code behind these papers is on the [software](/software/) page.
 ## Book chapter
 
 - **Holomorphic foliations and holonomy** (2009)
+  I. Nisoli
   In *Local Dynamics of Singular Holomorphic Foliations*, ETS, Pisa, 9–29

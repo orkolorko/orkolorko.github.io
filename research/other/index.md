@@ -17,3 +17,5 @@
 - I. Nisoli, *Partial holomorphic connections and extension of foliations*, Kyoto J. Math. 52 (2012), [arXiv:1010.3450](https://arxiv.org/abs/1010.3450).
 - S. Galatolo, I. Nisoli, *Shrinking targets in fast mixing flows and the geodesic flow on negatively curved manifolds*, Nonlinearity 24 (2011), [arXiv:1101.0486](https://arxiv.org/abs/1101.0486).
 - I. Nisoli, *Holomorphic foliations and holonomy*, in *Local Dynamics of Singular Holomorphic Foliations*, ETS, Pisa (2009).
+
+{{howtocite}}

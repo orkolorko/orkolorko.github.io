@@ -13,3 +13,5 @@
 {{figures bz-lyapunov nio-phase-diagram nio-lyapunov-resonances lasota-mackey}}
 
 論文とコードは[このページの英語版](/research/noise-induced-order/)にあります。
+
+{{howtocite}}

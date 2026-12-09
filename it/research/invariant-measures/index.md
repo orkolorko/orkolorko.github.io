@@ -10,3 +10,5 @@ L'operatore di trasferimento di una mappa descrive come evolvono le misure sotto
 {{figures u2d-henon u2d-lorenzlike diffusion-clt diffusion-poisson equivariant-measures lorenz2d intermittent}}
 
 Gli articoli e il codice sono nella [versione inglese di questa pagina](/research/invariant-measures/).
+
+{{howtocite}}

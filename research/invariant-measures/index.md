@@ -24,6 +24,8 @@ The transfer operator of a map describes how measures evolve under the dynamics,
 - S. Galatolo, I. Nisoli, *An elementary approach to rigorous approximation of invariant measures*, SIAM J. Appl. Dyn. Syst. 13 (2014), [arXiv:1109.2342](https://arxiv.org/abs/1109.2342).
 - S. Galatolo, I. Nisoli, C. Rojas, *Probability, statistics and computation in dynamical systems*, Math. Structures Comput. Sci. 24 (2014).
 
+{{howtocite}}
+
 ## Code
 
 - [RigorousInvariantMeasures.jl](https://github.com/JuliaDynamics/RigorousInvariantMeasures.jl), see the [software](/software/) page.

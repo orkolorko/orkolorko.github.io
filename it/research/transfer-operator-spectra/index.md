@@ -11,3 +11,5 @@ Oltre alla misura invariante, lo spettro dell'operatore di trasferimento porta c
 {{figures resolvent-map pseudospectrum gkw}}
 
 Gli articoli e il codice sono nella [versione inglese di questa pagina](/research/transfer-operator-spectra/).
+
+{{howtocite}}

@@ -13,3 +13,5 @@ Aggiungere rumore a un sistema caotico può renderlo più regolare: l'esponente 
 {{figures bz-lyapunov nio-phase-diagram nio-lyapunov-resonances lasota-mackey}}
 
 Gli articoli e il codice sono nella [versione inglese di questa pagina](/research/noise-induced-order/).
+
+{{howtocite}}
