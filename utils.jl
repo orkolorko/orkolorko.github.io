@@ -655,3 +655,30 @@ function llms_txt()
     println(io, "\nThe packages, and the code of each paper, are described at ", rstrip(PERSON.url, '/'), "/software/")
     String(take!(io))
 end
+
+# ---------------------------------------------------------------------------
+# Photos.  The credit line is the one the Isaac Newton Institute asks for, kept
+# in English in every language.
+
+const INI_OMD = "https://www.newton.ac.uk/event/omd/"
+const INI_OMDW01 = "https://www.newton.ac.uk/event/omdw01/"
+const PHOTOS = Dict(
+    "ini-2026" => ("ini-2026-08-19-talk.jpg", 1200, 800,
+        "Photos by the Isaac Newton Institute for Mathematical Sciences",
+        ("Talk on noise-induced order, Ruelle-Pollicott resonances and statistical periodicity at the workshop <a href=\"$INI_OMDW01\"><em>Operator approaches to dynamics: new connections</em></a> of the programme <a href=\"$INI_OMD\"><em>Operator methods for dynamical systems</em></a>, Isaac Newton Institute, Cambridge, 19 August 2026.",
+         "Palestra sobre ordem induzida por ruído, ressonâncias de Ruelle-Pollicott e periodicidade estatística no workshop <a href=\"$INI_OMDW01\"><em>Operator approaches to dynamics: new connections</em></a> do programa <a href=\"$INI_OMD\"><em>Operator methods for dynamical systems</em></a>, Isaac Newton Institute, Cambridge, 19 de agosto de 2026.",
+         "Seminario su ordine indotto dal rumore, risonanze di Ruelle-Pollicott e periodicità statistica al workshop <a href=\"$INI_OMDW01\"><em>Operator approaches to dynamics: new connections</em></a> del programma <a href=\"$INI_OMD\"><em>Operator methods for dynamical systems</em></a>, Isaac Newton Institute, Cambridge, 19 agosto 2026.",
+         "ケンブリッジのアイザック・ニュートン研究所、プログラム <a href=\"$INI_OMD\"><em>Operator methods for dynamical systems</em></a> のワークショップ <a href=\"$INI_OMDW01\"><em>Operator approaches to dynamics: new connections</em></a> での講演（ノイズ誘起秩序、ルエル・ポリコット共鳴と統計的周期性）、2026年8月19日。"),
+        ("Isaia Nisoli giving a talk, pointing towards the audience, in front of a projected slide and green chalkboards.",
+         "Isaia Nisoli durante uma palestra, apontando para o público, diante de um slide projetado e de quadros-negros verdes.",
+         "Isaia Nisoli durante un seminario, mentre indica il pubblico, davanti a una slide proiettata e a lavagne verdi.",
+         "投影されたスライドと緑の黒板の前で、聴衆を指さしながら講演するイザイア・ニゾーリ。")),
+)
+
+function hfun_photo(ids)
+    lang, _ = _lang_and_rel(); i = findfirst(==(lang), LANGS)
+    file, w, h, credit, caps, alts = PHOTOS[ids[1]]
+    path = "/assets/photos/$file"
+    "<div class=\"figs figs-one\"><figure><a href=\"$path\"><img src=\"$path\" width=\"$w\" height=\"$h\" alt=\"$(_esc(alts[i]))\"></a>" *
+        "<figcaption>$(caps[i])$(lang == "ja" ? "" : " ")$(_esc(credit)).</figcaption></figure></div>\n"
+end

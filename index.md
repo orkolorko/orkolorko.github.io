@@ -4,6 +4,8 @@
 
 I'm an Associate Professor at the Instituto de Matemática of UFRJ, Universidade Federal do Rio de Janeiro, where I have worked since November 2013. Until January 2027 I am also a Specially Appointed Associate Professor at the Research Institute for Electronic Science of Hokkaido University.
 
+{{photo ini-2026}}
+
 My research is on computer-assisted proofs in ergodic theory: certified computational methods that prove statements about the statistical properties of dynamical systems and stochastic processes, such as invariant measures, Lyapunov exponents, linear response and the spectra of transfer operators. Much of it follows one phenomenon, [noise-induced order](/research/noise-induced-order/).
 
 {{figures bz-lyapunov}}

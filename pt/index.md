@@ -4,6 +4,8 @@
 
 Sou Professor Associado do Instituto de Matemática da UFRJ, Universidade Federal do Rio de Janeiro, onde trabalho desde novembro de 2013. Até janeiro de 2027 sou também Specially Appointed Associate Professor no Research Institute for Electronic Science da Universidade de Hokkaido.
 
+{{photo ini-2026}}
+
 Minha pesquisa é sobre provas assistidas por computador em teoria ergódica: métodos computacionais certificados que provam afirmações sobre as propriedades estatísticas de sistemas dinâmicos e processos estocásticos, como medidas invariantes, expoentes de Lyapunov, resposta linear e espectros de operadores de transferência. Boa parte dela segue um único fenômeno, a [ordem induzida por ruído](/pt/research/noise-induced-order/).
 
 {{figures bz-lyapunov}}

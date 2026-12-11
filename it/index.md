@@ -4,6 +4,8 @@
 
 Sono Professore Associato all'Instituto de Matemática della UFRJ, Universidade Federal do Rio de Janeiro, dove lavoro dal novembre 2013. Fino a gennaio 2027 sono anche Specially Appointed Associate Professor al Research Institute for Electronic Science dell'Università di Hokkaido.
 
+{{photo ini-2026}}
+
 La mia ricerca riguarda le dimostrazioni assistite dal calcolatore in teoria ergodica: metodi computazionali certificati che dimostrano enunciati sulle proprietà statistiche di sistemi dinamici e processi stocastici, come misure invarianti, esponenti di Lyapunov, risposta lineare e spettri di operatori di trasferimento. Buona parte di essa segue un unico fenomeno, l'[ordine indotto dal rumore](/it/research/noise-induced-order/).
 
 {{figures bz-lyapunov}}
