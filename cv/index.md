@@ -40,7 +40,7 @@ The papers are on the [research](/research/) page, the talks on the [talks](/tal
 Doctorates, as principal supervisor, at UFRJ:
 
 - Charles Edgar Lopez Vereau, defended September 2024: *Rigorous computer assisted estimates of Lyapunov exponents for a family of unimodal maps with Gaussian noise* ([PDF](/assets/theses/vereau-2024-lyapunov-unimodal-gaussian-noise.pdf)); code: [PlateauExperiment.jl](https://github.com/orkolorko/PlateauExperiment.jl).
-- João Henrique Lírio da Silva, defended May 2026: *Computational Approaches to the Study of Chaotic Dynamical Systems*.
+- João Henrique Lírio da Silva, defended May 2026: *Computational Approaches to the Study of Chaotic Dynamical Systems* ([PDF](/assets/theses/lirio-2026-computational-approaches-chaotic-dynamical-systems.pdf)).
 - Talita Araújo, in progress.
 
 Doctoral students of colleagues, co-mentored on the computational side: X. Niu (with W. Bahsoun), L. Marangio (with S. Galatolo), T. Taylor-Crush (with W. Bahsoun), R. Lucena and R. Bioni Liberalquino (with M. J. Pacífico and S. Galatolo).

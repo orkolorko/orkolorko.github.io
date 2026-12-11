@@ -34,5 +34,5 @@ At the graduate level: Ergodic Theory, Differentiable Ergodic Theory, Topology, 
 Doctoral students at UFRJ:
 
 - Charles Edgar Lopez Vereau, Ph.D. 2024: *Rigorous computer assisted estimates of Lyapunov exponents for a family of unimodal maps with Gaussian noise* ([PDF](/assets/theses/vereau-2024-lyapunov-unimodal-gaussian-noise.pdf)); code: [PlateauExperiment.jl](https://github.com/orkolorko/PlateauExperiment.jl).
-- João Henrique Lírio da Silva, Ph.D. 2026: *Computational Approaches to the Study of Chaotic Dynamical Systems*.
+- João Henrique Lírio da Silva, Ph.D. 2026: *Computational Approaches to the Study of Chaotic Dynamical Systems* ([PDF](/assets/theses/lirio-2026-computational-approaches-chaotic-dynamical-systems.pdf)).
 - Talita Araújo, in progress.
