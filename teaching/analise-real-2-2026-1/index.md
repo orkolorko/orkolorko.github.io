@@ -25,6 +25,10 @@
 4. Spivak, M. *Calculus on Manifolds*. CRC Press.
 5. Munkres, J. R. *Analysis on Manifolds*. CRC Press.
 
+## Notas de aula
+
+*Real Analysis II: a course built around one problem* ([PDF](/assets/notes/analise-real-2-2026-1/real-analysis-ii.pdf), 168 páginas, em inglês). Nove capítulos ainda não têm texto.
+
 ## Avaliação
 
 - **P1:** 17/04/2026

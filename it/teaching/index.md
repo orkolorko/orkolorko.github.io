@@ -9,6 +9,11 @@ Le lezioni registrate e il materiale delle scuole estive sono nella pagina dei [
 - [MAA245 – Análise II (2026-1)](/teaching/analise-real-2-2026-1/), in portoghese
 - [Cálculo 1, corso serale (2024-1)](https://arquimedes.nce.ufrj.br/dm/isaia/ensino/calculo-1-turma-noturna-e217/), sulla mia precedente pagina della UFRJ
 
+## Dispense
+
+- *Rigorous computational ergodic theory* ([PDF](/assets/notes/computational-ergodic-theory/rigorous-computational-ergodic-theory.pdf), 36 pagine; versione del 12 dicembre 2026, in corso), in inglese.
+- *Real Analysis II: a course built around one problem* ([PDF](/assets/notes/analise-real-2-2026-1/real-analysis-ii.pdf), 168 pagine), le dispense di [MAA245 – Análise II (2026-1)](/teaching/analise-real-2-2026-1/), in inglese; nove capitoli non hanno ancora il testo.
+
 ## Alla UFRJ
 
 Insegno alla UFRJ dal 2013. Nei corsi di laurea: Calcolo III (integrali multipli, teoremi di Green, di Stokes e della divergenza), tredici volte, coordinando il corso unificato nelle sue sezioni parallele; Calcolo IV (serie di Taylor e di Fourier, trasformate di Laplace, equazioni differenziali ordinarie), quattro volte, coordinando la versione unificata e il suo adattamento a distanza durante la pandemia; e corsi introduttivi di calcolo per Economia, Amministrazione e Farmacia.

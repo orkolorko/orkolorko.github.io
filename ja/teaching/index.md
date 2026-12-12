@@ -9,6 +9,11 @@
 - [MAA245 – Análise II (2026-1)](/teaching/analise-real-2-2026-1/)（ポルトガル語）
 - [Cálculo 1、夜間クラス (2024-1)](https://arquimedes.nce.ufrj.br/dm/isaia/ensino/calculo-1-turma-noturna-e217/)、UFRJ の以前のページ
 
+## 講義ノート
+
+- *Rigorous computational ergodic theory*（[PDF](/assets/notes/computational-ergodic-theory/rigorous-computational-ergodic-theory.pdf)、36ページ、2026年12月12日版、執筆中）、英語。
+- *Real Analysis II: a course built around one problem*（[PDF](/assets/notes/analise-real-2-2026-1/real-analysis-ii.pdf)、168ページ）、[MAA245 – Análise II (2026-1)](/teaching/analise-real-2-2026-1/) の講義ノート、英語。9つの章はまだ本文がありません。
+
 ## UFRJ にて
 
 2013年から UFRJ で教えています。学部では、微積分 III（重積分、グリーン、ストークス、発散定理）を13回担当し、並行する複数クラスの統一授業をコーディネートしました。微積分 IV（テイラー級数とフーリエ級数、ラプラス変換、常微分方程式）を4回担当し、統一版とパンデミック中の遠隔版をコーディネートしました。また経済学、経営学、薬学向けの微積分入門も担当しました。

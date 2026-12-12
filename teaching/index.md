@@ -1,4 +1,5 @@
 @def title = "Teaching"
+@def hasmath = true
 
 # Teaching
 
@@ -13,6 +14,11 @@ Recorded courses and summer-school material are on the [online courses](/courses
 ### 2024
 
 - [Cálculo 1, evening class (2024-1)](https://arquimedes.nce.ufrj.br/dm/isaia/ensino/calculo-1-turma-noturna-e217/), on my previous UFRJ page
+
+## Lecture notes
+
+- *Rigorous computational ergodic theory* ([PDF](/assets/notes/computational-ergodic-theory/rigorous-computational-ergodic-theory.pdf), 36 pages; version of 12 December 2026, in progress): the Birkhoff and von Neumann theorems read as statements about measurements, the Koopman operator of the doubling map, the maximal inequality, and constructive functional analysis.
+- *Real Analysis II: a course built around one problem* ([PDF](/assets/notes/analise-real-2-2026-1/real-analysis-ii.pdf), 168 pages), the notes of [MAA245 – Análise II (2026-1)](/teaching/analise-real-2-2026-1/), in English: analysis in $\mathbb{R}^n$, differential forms and de Rham cohomology, around the isoperimetric inequality $4\pi A \le L^2$. Nine of its chapters are headings without text so far.
 
 ## At UFRJ
 

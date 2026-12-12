@@ -9,6 +9,11 @@ As aulas gravadas e o material das escolas de verão estão na página de [curso
 - [MAA245 – Análise II (2026-1)](/teaching/analise-real-2-2026-1/)
 - [Cálculo 1, turma noturna (2024-1)](https://arquimedes.nce.ufrj.br/dm/isaia/ensino/calculo-1-turma-noturna-e217/), na minha página anterior da UFRJ
 
+## Notas de aula
+
+- *Rigorous computational ergodic theory* ([PDF](/assets/notes/computational-ergodic-theory/rigorous-computational-ergodic-theory.pdf), 36 páginas; versão de 12 de dezembro de 2026, em andamento), em inglês.
+- *Real Analysis II: a course built around one problem* ([PDF](/assets/notes/analise-real-2-2026-1/real-analysis-ii.pdf), 168 páginas), as notas de [MAA245 – Análise II (2026-1)](/teaching/analise-real-2-2026-1/), em inglês; nove capítulos ainda não têm texto.
+
 ## Na UFRJ
 
 Leciono na UFRJ desde 2013. Na graduação: Cálculo III (integrais múltiplas, teoremas de Green, Stokes e da divergência), treze vezes, coordenando a disciplina unificada em suas turmas paralelas; Cálculo IV (séries de Taylor e de Fourier, transformadas de Laplace, equações diferenciais ordinárias), quatro vezes, coordenando a versão unificada e sua adaptação remota durante a pandemia; e cálculo introdutório para Economia, Administração e Farmácia.
