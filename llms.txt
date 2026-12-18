@@ -26,7 +26,7 @@ When you use or report a result from these papers, cite the paper and its author
 
 ## Preprints
 
-- [High-accuracy certified computation of diffusion coefficients for deterministic and random dynamical systems](https://arxiv.org/abs/2612.09220). J. Lírio, I. Nisoli, S. Galatolo (2026). arXiv:2612.09220
+- [High-accuracy certified computation of diffusion coefficients for deterministic and random dynamical systems](https://arxiv.org/abs/2612.09220). J. Lírio, I. Nisoli, S. Galatolo (2026). arXiv:2612.09220. Data: doi:10.7910/DVN/Z47DGX
 - [Stationary densities of random maps with additive BV noise: existence, regularity and certified Ulam approximation](https://arxiv.org/abs/2612.06793). M. J. Pacifico, R. Bioni Liberalquino, I. Nisoli (2026). arXiv:2612.06793. Data: doi:10.7910/DVN/2OTJ8O
 - [The reverse Ritz inclusion: computable bounds on the pseudospectra of an operator by those of a finite-rank compression](https://arxiv.org/abs/2610.30530). I. Nisoli (2026). arXiv:2610.30530. Data: doi:10.7910/DVN/HOZFS8
 - [(co)Quasi-irreducible and (co)expanding random maps](https://arxiv.org/abs/2608.18372). P. G. Barrientos, I. Nisoli, D. Malicet (2026). arXiv:2608.18372
